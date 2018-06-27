@@ -687,8 +687,8 @@
 成功：
 ```
 {
-	"data": [
-		"goods": {
+	"data": {
+		"goods":{
 			"name": "",
 			"image": "",
 			"sold": "10000",
@@ -697,15 +697,14 @@
 			"intro": "xxx",
 			"catalog": "",
 			"subCatalog": ""
-
-		],
+		},
 	"url": {
 		"self": "route",
 		"next": "route",
 		"pre": "route"
 		},
 	"status": "success",
-	"key": "timestamp + md5"
-		
+	"key": "timestamp + md5"	
+		}
 }
 ```
