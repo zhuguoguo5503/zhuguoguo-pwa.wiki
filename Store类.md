@@ -44,13 +44,13 @@
 成功：
 ```
 {
-	"data": {
+	"data": [{
 		""，
 		""，
 		""，
 		""，
 		""	
-		},
+		}],
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -216,7 +216,7 @@
 ```
 {
 	"data": {
-		"storeID":"1"
+		"storeID": "1"
 		"position": "",
 	},
 	"url": {
@@ -263,11 +263,12 @@
 	"store":{
 		"name": "",
 		"image": "",
-		"phone":"",
+		"phone": "",
 		"address": "",
 		"position": "",
 		"opening": "08:00",
 		"closing": "17:00",
+		"otherAdress": "",
 		"price": "100¥",
 		"grade": 5.0,
 		"catalog": "",
@@ -285,3 +286,72 @@
 }
 ```
 
+## 获取优惠信息（进入店铺）
+```
+{
+	"data": {
+		"storeID": "1"，
+		"position": ""
+	},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 201
+	},
+	"status": warning
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 202
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+成功：
+```
+{
+	"data":{
+	"special":{
+		"coupons": [{
+			"",
+			"",
+			"",
+			"",
+			""
+		}]
+		"discount": "",
+	},
+		
+	
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
