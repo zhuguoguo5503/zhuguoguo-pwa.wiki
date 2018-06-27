@@ -269,6 +269,7 @@
 		"opening": "08:00",
 		"closing": "17:00",
 		"otherAdress": "",
+		"sold": "10000",
 		"price": "100¥",
 		"grade": 5.0,
 		"catalog": "",
