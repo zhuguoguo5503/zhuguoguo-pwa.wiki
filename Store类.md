@@ -2,8 +2,7 @@
 
 ```
 {
-	"data": {
-	},
+	"data": {},
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -17,28 +16,31 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -81,28 +83,31 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": warning
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -123,10 +128,8 @@
 }
 ```
 
-
-
-
 ## 获取所有店铺
+
 ```
 {
 	"data": {
@@ -145,31 +148,35 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": warning
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
+
 ```
 {
 	"data": [{
@@ -233,6 +240,7 @@
 ```
 
 ## 获取店铺信息（进入店铺）
+
 ```
 {
 	"data": {
@@ -252,28 +260,31 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": warning
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -294,8 +305,6 @@
 		"catalog": "",
 		"subCatalog": ""
 	},
-		
-	
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -305,8 +314,6 @@
 	"key": "timestamp + md5"
 }
 ```
-
-
 
 ## 获取店铺所有评论分类（进入店铺）
 ```
@@ -328,28 +335,31 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": warning
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -394,28 +404,31 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": warning
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -459,7 +472,6 @@
 }
 ```
 
-
 ## 获取商品一级目录列表（进入店铺）
 ```
 {
@@ -480,28 +492,31 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": warning
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -546,6 +561,7 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
@@ -557,6 +573,7 @@
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
@@ -568,6 +585,7 @@
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -591,7 +609,6 @@
 }
 ```
 
-
 ## 获取所有商品列表（进入店铺）
 ```
 {
@@ -612,6 +629,7 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
@@ -623,6 +641,7 @@
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
@@ -634,6 +653,7 @@
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
@@ -687,6 +707,7 @@
 	"key": "timestmap + md5"
 }
 ```
+
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
@@ -698,6 +719,7 @@
 	"key": "timestamp + md5"
 }
 ```
+
 2. 验证url.self是否相同。如果不同。
 ```
 {
@@ -709,6 +731,7 @@
 	"key": "timestamp + md5"
 }
 ```
+
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功：
