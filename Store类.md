@@ -24,7 +24,7 @@
 		"msg": "链接超时!",
 		"msgCode": 201
 	},
-	"status": 
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -87,7 +87,7 @@
 		"msg": "链接超时!",
 		"msgCode": 201
 	},
-	"status": 
+	"status": warning
 	"key": "timestamp + md5"
 }
 ```
@@ -151,7 +151,7 @@
 		"msg": "链接超时!",
 		"msgCode": 201
 	},
-	"status": 
+	"status": warning
 	"key": "timestamp + md5"
 }
 ```
@@ -212,7 +212,7 @@
 }
 ```
 
-## 获取所有商品（没写完勿动）
+## 获取店铺信息（进入店铺）
 ```
 {
 	"data": {
@@ -239,7 +239,7 @@
 		"msg": "链接超时!",
 		"msgCode": 201
 	},
-	"status": 
+	"status": warning
 	"key": "timestamp + md5"
 }
 ```
@@ -259,37 +259,22 @@
 成功：
 ```
 {
-	"data": [{
+	"data":{
+	"store":{
 		"name": "",
 		"image": "",
+		"phone":"",
 		"address": "",
 		"position": "",
 		"opening": "08:00",
 		"closing": "17:00",
+		"price": "100¥",
 		"grade": 5.0,
 		"catalog": "",
 		"subCatalog": ""
-	}, {
-		"name": "",
-		"image": "",
-		"address": "",
-		"position": "",
-		"opening": "08:00",
-		"closing": "17:00",
-		"grade": 5.0,
-		"catalog": "",
-		"subCatalog": ""
-	}, {
-		"name": "",
-		"image": "",
-		"address": "",
-		"position": "",
-		"opening": "08:00",
-		"closing": "17:00",
-		"grade": 5.0,
-		"catalog": "",
-		"subCatalog": ""
-	}],
+	},
+		
+	
 	"url": {
 		"self": "route",
 		"next": "route",
