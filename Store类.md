@@ -515,7 +515,6 @@
 	"data": {
 		"storeID": "1"，
 		"position": ""
-		"catalogLevelOne": ""
 	},
 	"url": {
 		"self": "route",
@@ -581,7 +580,7 @@
 	"data": {
 		"storeID": "1"，
 		"position": ""
-		"catalogLevelTwo": ""
+		"catalogLevelOne": ""
 	},
 	"url": {
 		"self": "route",
@@ -711,13 +710,19 @@
 }
 ```
 
-## 获取（进入店铺）（未写完）
+## 获取目录里所有商品（进入店铺）（未写完）
 ```
 {
-	"data": {
+	"data": [{
 		"storeID": "1"，
-		"position": ""
-	},
+		"position": ""，
+		"catalogLevelOne": ""
+		},
+		{
+		"storeID": "1"，
+		"position": ""，
+		"catalogLevelTwo": ""
+		}],
 	"url": {
 		"self": "route",
 		"next": "route",
