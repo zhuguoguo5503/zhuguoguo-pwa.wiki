@@ -1,20 +1,77 @@
+## 获取所有粉丝及果友
 ```
 {
 	"data": {
-		"phone": "12345678912",
-		"password": "123456",
-		"passwordConfirm": "123456",
-		"code": "654321",
-		"authCode": "12345"
+		"id": 1
 	},
 	"url": {
-		"self": "http:www.xxx.com"
+		"self": ""
 	},
 	"sharer": {
-		"angle": "xxx",
-		"first": "xxx",
-		"second": "xxx"
+		"angle": "",
+		"first": "",
+		"second": ""
 	},
-	"key": "md5+timestemp"
+	"key": "timestamp + md5"
+}
+```
+
+1. 检测时间戳——误差超过60s
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 检测self与url是否相符
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检测是否有sharer。有则备份，无则跳过
+
+成功：
+```
+{
+	"data": [{
+		"id": 1,
+		"name": "",
+		"treeExp": 777,
+		"fruitSum": 100,
+		"fruitSurplus": 10,
+		"relation": "friend",
+	}, {
+		"id": 1,
+		"name": "",
+		"treeExp": 777,
+		"fruitSum": 100,
+		"fruitSurplus": 10
+		"relation": "follower",
+	}, {
+		"id": 1,
+		"name": "",
+		"treeExp": 777,
+		"fruitSum": 100,
+		"fruitSurplus": 10
+		"relation": "follower",
+	}],
+	"url": {
+		"self": "",
+		"next": "",
+		"pre": ""
+	},
+	"key": "timestamp + md5"
 }
 ```
