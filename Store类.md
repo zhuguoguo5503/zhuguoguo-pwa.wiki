@@ -317,12 +317,11 @@
 }
 ```
 
-## 获取店铺所有评论分类（进入店铺）
+## 获取店铺所有商品评论（进入店铺）
 ```
 {
 	"data": {
 		"storeID": "1"，
-		"position": ""
 	},
 	"url": {
 		"self": "route",
@@ -368,12 +367,31 @@
 ```
 {
 	"data": {
-	"catalog": [
-			"",
-			"",
-			"",
-			"",
-			""
+	"evaluation": [
+			{"name": "111",
+			"image": "",
+			"time": "11:11",
+			"position": "",
+			"grade": "5.0",
+			"evaluation": "xxx",
+			"reply": "xxx",
+			"catalog": ""},
+			{"name": "222",
+			"image": "",
+			"time": "12:12",
+			"position": "",
+			"grade": "4.0",
+			"evaluation": "xxx",
+			"reply": "xxx",
+			"catalog": ""},
+			{"name": "333",
+			"image": "",
+			"time": "13:13",
+			"position": "",
+			"grade": "3.0",
+			"evaluation": "xxx",
+			"reply": "xxx",
+			"catalog": ""}
 		],
 	"url": {
 		"self": "route",
@@ -386,12 +404,11 @@
 }
 ```
 
-## 获取店铺全部评论（进入店铺）
+## 获取商品所有评论（进入店铺）
 ```
 {
 	"data": {
-		"storeID": "1"，
-		"position": ""
+		"goodsID": "1"，
 	},
 	"url": {
 		"self": "route",
