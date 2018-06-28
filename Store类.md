@@ -301,7 +301,6 @@
 		"position": "",
 		"opening": "08:00",
 		"closing": "17:00",
-		"otherAdress": "",
 		"sold": "10000",
 		"grade": 5.0,
 		"sales":[
