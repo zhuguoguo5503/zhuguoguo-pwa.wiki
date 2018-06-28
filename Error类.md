@@ -33,7 +33,7 @@
 {
 	"data": {
 		"msg": "验证码错误",
-		"msgCode": 131
+		"msgCode": 103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -48,7 +48,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 103
+		"msgCode": 111
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -61,7 +61,7 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 104
+		"msgCode": 112
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -74,7 +74,7 @@
 {
 	"data": {
 		"msg": "手机号已被注册!",
-		"msgCode": 105
+		"msgCode": 113
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -87,7 +87,7 @@
 {
 	"data": {
 		"msg": "手机号未注册!",
-		"msgCode": 110
+		"msgCode": 114
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -100,7 +100,7 @@
 {
 	"data": {
 		"msg": "账号异常!",
-		"msgCode": "023"
+		"msgCode": 115
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -115,7 +115,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 106
+		"msgCode": 121
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -128,7 +128,7 @@
 {
 	"data": {
 		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 107
+		"msgCode": 122
 	},
 	"status": "error",
 	"key": "timestamp + md5"
