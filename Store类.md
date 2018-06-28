@@ -91,7 +91,7 @@
 		"msg": "链接超时!",
 		"msgCode": 101
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -156,7 +156,7 @@
 		"msg": "链接超时!",
 		"msgCode": 101
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -268,7 +268,7 @@
 		"msg": "链接超时!",
 		"msgCode": 101
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -343,7 +343,7 @@
 		"msg": "链接超时!",
 		"msgCode": 101
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -412,7 +412,7 @@
 		"msg": "链接超时!",
 		"msgCode": 101
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -500,7 +500,7 @@
 		"msg": "链接超时!",
 		"msgCode": 101
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -545,7 +545,7 @@
 {
 	"data": {
 		"storeID": "1"，
-		"position": ""
+		"position": "",
 		"catalogLevelOne": ""
 	},
 	"url": {
@@ -569,7 +569,7 @@
 		"msg": "链接超时!",
 		"msgCode": 201
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -637,7 +637,7 @@
 		"msg": "链接超时!",
 		"msgCode": 201
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
@@ -681,7 +681,7 @@
 }
 ```
 
-## 获取目录里所有商品（进入店铺）（未写完）
+## 获取目录里所有商品（进入店铺）
 ```
 {
 	"data": [{
@@ -715,7 +715,7 @@
 		"msg": "链接超时!",
 		"msgCode": 201
 	},
-	"status": warning
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
