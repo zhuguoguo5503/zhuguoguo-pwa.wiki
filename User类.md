@@ -889,3 +889,91 @@
 	"key": "timestamp + md5"
 	}
 ```
+
+### 绑定身份证
+```
+{
+	"data": {
+		"IDname":""，
+		"IDNumber":""
+		},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+		},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检测身份证姓名是否为空——身份证姓名为空
+```
+{
+	"data": {
+		"msg": "身份证姓名不能为空!",
+		"msgCode": 141
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+4. 检测身份证号码是否为空——身份证号码为空
+```
+{
+	"data": {
+		"msg": "身份证号码不能为空!",
+		"msgCode": 142
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测验证码是否为空——不为空，验证码错误
+```
+{
+	"data": {
+		"msg": "验证码错误",
+		"msgCode": 103
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+
+```
+{
+	"data": {
+		"IDname":"刘x"，
+		"IDNumber":"123456********1234"
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
