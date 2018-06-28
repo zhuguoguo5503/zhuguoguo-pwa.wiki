@@ -292,33 +292,34 @@
 成功：
 ```
 {
-	"data":{
-	"store":{
-		"name": "",
-		"image": "",
-		"phone": "",
-		"address": "",
-		"position": "",
-		"opening": "08:00",
-		"closing": "17:00",
-		"sold": "10000",
-		"grade": 5.0,
-		"sales":[
-			"",
-			"",
-			"",
-			""
-		]
-		"catalog": "",
-		"subCatalog": ""
-	},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
-	"status": "success",
-	"key": "timestamp + md5"
+	"data": {
+		"store": {
+			"name": "",
+			"image": "",
+			"phone": "",
+			"address": "",
+			"position": "",
+			"opening": "08:00",
+			"closing": "17:00",
+			"sold": "10000",
+			"grade": 5.0,
+			"sales": [
+				"",
+				"",
+				"",
+				""
+			],
+			"catalog": "",
+			"subCatalog": ""
+		},
+		"url": {
+			"self": "route",
+			"next": "route",
+			"pre": "route"
+		},
+		"status": "success",
+		"key": "timestamp + md5"
+	}
 }
 ```
 
