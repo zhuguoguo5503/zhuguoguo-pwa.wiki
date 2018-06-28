@@ -43,55 +43,56 @@
 
 成功：
 ```
+//8个一页
 {
 	"data": [{
 		"id": 1,
 		"storeId": 1,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}, {
 		"id": 2,
 		"storeId": 2,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}, {
 		"id": 3,
 		"storeId": 4,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}, {
 		"id": 4,
 		"storeId": 8,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}, {
 		"id": 5,
 		"storeId": 3,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}, {
 		"id": 6,
 		"storeId": 24,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}, {
 		"id": 7,
 		"storeId": 65,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}, {
 		"id": 8,
 		"storeId": 90,
 		"name": "",
 		"ad": "",
-		"sales": {}
+		"sales": []
 	}],
 	"url": {
 		"self": "",
