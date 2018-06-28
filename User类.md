@@ -371,7 +371,7 @@
 		"phone": "",
 		"nickname": "",
 		"image": "",
-		"address": ""
+		"address": "",
 		"sex": ""
 		},
 	"url": {
@@ -422,44 +422,95 @@
 	}
 ```
 
-### 进入收藏夹（未完成）
+### 进入收藏夹
 ```
 {
 	"store": [{
 			"ID": "",
 			"name": "",
+			"image": "",
 			"address": "",
+			"position": "",
+			"opening": "08:00",
+			"closing": "17:00",
+			"grade": 5.0,
+			"sales": [
+				"",
+				"",
+				"",
+				""
+			],
 			"catalog": "",
-			"subcatalog": ""
+			"subCatalog": ""
 		},
 		{
 			"ID": "",
 			"name": "",
+			"image": "",
 			"address": "",
+			"position": "",
+			"opening": "08:00",
+			"closing": "17:00",
+			"grade": 5.0,
+			"sales": [
+				"",
+				"",
+				"",
+				""
+			],
 			"catalog": "",
-			"subcatalog": ""
+			"subCatalog": ""
 		},
 		{
 			"ID": "",
 			"name": "",
+			"image": "",
 			"address": "",
+			"position": "",
+			"opening": "08:00",
+			"closing": "17:00",
+			"grade": 5.0,
+			"sales": [
+				"",
+				"",
+				"",
+				""
+			],
 			"catalog": "",
-			"subcatalog": ""
+			"subCatalog": ""
 		}
 	],
 	"goods": [{
-			"ID": "",
-			"Name": "xxx",
-			"catalog": "xxx"
+			"ID": "1",
+			"name": "1",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 		},
 		{
-			"ID": "",
-			"Name": "xxx",
-			"catalog": "xxx"
+			"ID": "1",
+			"name": "1",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 		}, {
-			"ID": "",
-			"Name": "xxx",
-			"catalog": "xxx"
+			"ID": "1",
+			"name": "1",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 		}
 	],
 
