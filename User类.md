@@ -364,7 +364,7 @@
 	}
 ```
 
-### 修改个人信息（未完成）
+### 修改个人信息
 ```
 {
 	"data": {
@@ -420,5 +420,51 @@
 	"status":"success",
 	"key": "timestamp + md5"
 	}
+```
+
+### 进入收藏夹（未完成）
+```
+{
+	"store": [{
+			"ID": "",
+			"name": "",
+			"address": "",
+			"catalog": "",
+			"subcatalog": ""
+		},
+		{
+			"ID": "",
+			"name": "",
+			"address": "",
+			"catalog": "",
+			"subcatalog": ""
+		},
+		{
+			"ID": "",
+			"name": "",
+			"address": "",
+			"catalog": "",
+			"subcatalog": ""
+		}
+	],
+	"goods": [{
+			"ID": "",
+			"Name": "xxx",
+			"catalog": "xxx"
+		},
+		{
+			"ID": "",
+			"Name": "xxx",
+			"catalog": "xxx"
+		}, {
+			"ID": "",
+			"Name": "xxx",
+			"catalog": "xxx"
+		}
+	],
+
+	"status": "success",
+	"key": "md5+timestemp"
+}
 ```
 
