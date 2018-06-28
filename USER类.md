@@ -1,4 +1,4 @@
-## 注册（未写完）
+### 注册（未写完）
 ```
 {
 	"data": {
@@ -43,7 +43,99 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-4.
+4. 检测验证码是否为空——不为空，验证码错误
+```
+{
+	"data": {
+		"msg": "验证码错误",
+		"msgCode": 131
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+5.检测手机号是否为空——手机号为空
+```
+{
+	"data": {
+		"msg": "手机号不能为空!",
+		"msgCode": 103
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+6. 检测手机号格式——手机号格式错误
+```
+{
+	"data": {
+		"msg": "手机号格式格式错误!",
+		"msgCode": 104
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+7. 检测手机号唯一性——手机号不唯一
+```
+{
+	"data": {
+		"msg": "手机号已被注册!",
+		"msgCode": 105
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+8. 检测手机号是否已注册——手机号未注册
+```
+{
+	"data": {
+		"msg": "手机号未注册!",
+		"msgCode": 110
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+9. 检测账号是否被禁止登陆——账号被禁止登陆
+```
+{
+	"data": {
+		"msg": "账号异常!",
+		"msgCode": "023"
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+10. 检测密码是否为空——密码为空
+```
+{
+	"data": {
+		"msg": "密码不能为空",
+		"msgCode": 106
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+11. 检测密码是否符合要求——密码不符合要求
+```
+{
+	"data": {
+		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
+		"msgCode": 107
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
 
 
 
