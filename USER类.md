@@ -24,7 +24,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 101
 	},
 	"status": warning
 	"key": "timestamp + md5"
@@ -35,7 +35,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -43,7 +43,7 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-
+4.
 
 
 
