@@ -1267,3 +1267,87 @@
 ```
 
 
+### 退换售后
+```
+{
+	"data": {
+		},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+成功
+
+```
+{
+	"data": {
+		"goods": [{
+			"ID": "1",
+			"name": "xxx",
+			"image": "",
+			"subCatalog": "xxx",
+			"count": "10",
+			"price": "100",
+			"intro": "xxx",
+			"logisticsInformation": "",
+			"status": "待退换"
+		}, {
+			"ID": "2",
+			"name": "xxx",
+			"image": "",
+			"subCatalog": "xxx",
+			"count": "10",
+			"price": "100",
+			"intro": "xxx",
+			"logisticsInformation": "",
+			"status": "待退换"
+		}, {
+			"ID": "3",
+			"name": "xxx",
+			"image": "",
+			"subCatalog": "xxx",
+			"count": "10",
+			"price": "100",
+			"intro": "xxx",
+			"logisticsInformation": "",
+			"status": "待退换"
+		}]
+
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+
