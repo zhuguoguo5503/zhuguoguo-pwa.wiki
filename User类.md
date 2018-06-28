@@ -569,20 +569,87 @@
 ```
 {
 	"data": {
-		"ID": "",
-		"name": "",
-		"image": "",
-		"address": "",
-		"position": "",
-		"opening": "08:00",
-		"closing": "17:00",
-		"grade": 5.0,
-		"sales":[
-			"",
-			"",
-			"",
-			""
-		]
+		"store"：{
+			"ID": "",
+			"name": "",
+			"image": "",
+			"address": "",
+			"position": "",
+			"opening": "08:00",
+			"closing": "17:00",
+			"grade": 5.0,
+			"sales":[
+				"",
+				"",
+				"",
+				""
+				]
+		"catalog": "",
+		"subCatalog": ""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+### 查看收藏的商品
+```
+{
+	"data": {
+		"goodsID": "1",
+		},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": warning
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功
+
+```
+{
+	"data": {
+		"goods":{
+			"name": "1",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"particular": "xxx",
+			"sales":"",
+			"catalog": "",
+			"subCatalog": ""
+			},
 		"catalog": "",
 		"subCatalog": ""
 		},
