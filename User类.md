@@ -488,6 +488,7 @@
 			"price": "100¥",
 			"sum": "5000",
 			"intro": "xxx",
+			"sales":"",
 			"catalog": "",
 			"subCatalog": ""
 		},
@@ -499,6 +500,7 @@
 			"price": "100¥",
 			"sum": "5000",
 			"intro": "xxx",
+			"sales":"",
 			"catalog": "",
 			"subCatalog": ""
 		}, {
@@ -509,6 +511,7 @@
 			"price": "100¥",
 			"sum": "5000",
 			"intro": "xxx",
+			"sales":"",
 			"catalog": "",
 			"subCatalog": ""
 		}
