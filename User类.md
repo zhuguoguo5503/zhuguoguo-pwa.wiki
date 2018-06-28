@@ -1236,7 +1236,7 @@
 			"count": "10",
 			"price": "100",
 			"intro": "xxx",
-			"logisticsInformation": "",
+			"logistics": "",
 			"status": "待收货"
 		}, {
 			"ID": "2",
@@ -1246,7 +1246,7 @@
 			"count": "10",
 			"price": "100",
 			"intro": "xxx",
-			"logisticsInformation": "",
+			"logistics": "",
 			"status": "待收货"
 		}, {
 			"ID": "3",
@@ -1256,7 +1256,7 @@
 			"count": "10",
 			"price": "100",
 			"intro": "xxx",
-			"logisticsInformation": "",
+			"logistics": "",
 			"status": "待收货"
 		}]
 
@@ -1320,7 +1320,7 @@
 			"count": "10",
 			"price": "100",
 			"intro": "xxx",
-			"logisticsInformation": "",
+			"logistics": "",
 			"status": "待退换"
 		}, {
 			"ID": "2",
@@ -1330,7 +1330,7 @@
 			"count": "10",
 			"price": "100",
 			"intro": "xxx",
-			"logisticsInformation": "",
+			"logistics": "",
 			"status": "待退换"
 		}, {
 			"ID": "3",
@@ -1340,7 +1340,7 @@
 			"count": "10",
 			"price": "100",
 			"intro": "xxx",
-			"logisticsInformation": "",
+			"logistics": "",
 			"status": "待退换"
 		}]
 
