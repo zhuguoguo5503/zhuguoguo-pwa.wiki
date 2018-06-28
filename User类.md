@@ -846,11 +846,6 @@
 	"url": {
 		"self": "route"
 	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-		},
 	"key": "timestmap + md5"
 }
 ```
@@ -900,11 +895,6 @@
 	"url": {
 		"self": "route"
 	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-		},
 	"key": "timestmap + md5"
 }
 ```
@@ -982,6 +972,53 @@
 	"data": {
 		"IDname":"刘x"，
 		"IDNumber":"123456********1234"
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+### 绑定收货地址
+```
+{
+	"data": {
+		"address":""
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+成功
+
+```
+{
+	"data": {
 		},
 	"status":"success",
 	"key": "timestamp + md5"
