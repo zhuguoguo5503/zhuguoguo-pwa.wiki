@@ -1032,6 +1032,11 @@
 	"url": {
 		"self": "route"
 	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
 	"key": "timestmap + md5"
 }
 ```
