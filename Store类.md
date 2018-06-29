@@ -247,8 +247,8 @@
 ```
 {
 	"data": {
-		"storeID": "1"
-		"position": "",
+		"storeID": "1",
+		"position": ""
 	},
 	"url": {
 		"self": "route",
@@ -328,7 +328,7 @@
 ```
 {
 	"data": {
-		"storeID": "1"，
+		"storeID": "1",
 	},
 	"url": {
 		"self": "route",
@@ -977,9 +977,9 @@
 			},
 			{
 			"ID":"3"
-			},
-		}],
+			}],
 		"position":""
+		}
 	"url": {
 		"self": "route",
 		"next": "route",
