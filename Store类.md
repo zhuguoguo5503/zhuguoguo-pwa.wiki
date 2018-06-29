@@ -23,7 +23,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -35,7 +35,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -90,7 +90,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -102,7 +102,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -155,7 +155,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -167,7 +167,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -269,7 +269,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -281,7 +281,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -349,7 +349,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -361,7 +361,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -436,7 +436,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -448,7 +448,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -524,7 +524,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -536,7 +536,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -856,7 +856,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -868,7 +868,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -928,7 +928,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -940,7 +940,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -999,7 +999,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1011,7 +1011,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
