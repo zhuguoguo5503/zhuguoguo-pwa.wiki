@@ -1040,7 +1040,7 @@
 ```
 {
 	"data": {
-		"name": "",
+		"storeName": "",
 		"image": [
 			"",
 			"",
@@ -1108,8 +1108,40 @@
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 
-4.
-
+4.检测店铺名字是否为空——店铺名字为空
+```
+{
+	"data": {
+		"msg": "店铺名字不能为空!",
+		"msgCode": 251
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5.检测店铺地址是否为空——店铺地址为空
+```
+{
+	"data": {
+		"msg": "店铺地址不能为空!",
+		"msgCode": 252
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+6.检测店铺位置信息——店铺位置信息未选择
+```
+{
+	"data": {
+		"msg": "请选择店铺位置信息",
+		"msgCode": 253
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+7.
 
 
 
