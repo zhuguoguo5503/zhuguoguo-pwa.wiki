@@ -1,38 +1,15 @@
-## 创建商铺（未写完）
+## 商家注册（未写完）
 ```
 {
 	"data": {
-		"storeName": "",
-		"image": [
-			"",
-			"",
-			"",
-			""
-		],
 		"phone": "",
-		"address": "",
-		"position": "",
-		"intro": "xxx",
-		"notice": "xxx",
-		"sales": [
-			"",
-			"",
-			"",
-			""
-		],
-		"opening": "08:00",
-		"closing": "17:00",
-		"linkmanName":"",
-		"linkmanPhone":"",
-		"catalog": "",
-		"subCatalog": ""
+		"password": "",
+		"passwordConfirm": "",
+		"code": "",
+		"authCode": ""
 	},
-	"position": "",
-
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -42,83 +19,305 @@
 	"key": "timestmap + md5"
 }
 ```
-
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
 ```
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 201
+		"msgCode": 501
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
-
 2. 验证url.self是否相同。如果不同。
 ```
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 202
+		"msgCode": 502
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
 
-4.检测店铺名字是否为空——店铺名字为空
+
+4.检测手机号是否为空——手机号为空
 ```
 {
 	"data": {
-		"msg": "店铺名字不能为空!",
-		"msgCode": 251
+		"msg": "手机号不能为空!",
+		"msgCode": 511
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-5.检测店铺地址是否为空——店铺地址为空
+5. 检测手机号格式——手机号格式错误
 ```
 {
 	"data": {
-		"msg": "店铺地址不能为空!",
-		"msgCode": 252
+		"msg": "手机号格式格式错误!",
+		"msgCode": 512
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-6.检测店铺位置信息——店铺位置信息未选择
+6. 检测手机号唯一性——手机号不唯一
 ```
 {
 	"data": {
-		"msg": "请选择店铺位置信息",
-		"msgCode": 253
+		"msg": "手机号已被注册!",
+		"msgCode": 513
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-7.
 
-
-
-成功：
+7. 检测密码是否为空——密码为空
 ```
 {
 	"data": {
+		"msg": "密码不能为空",
+		"msgCode": 521
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+8. 检测密码是否符合要求——密码不符合要求
+```
+{
+	"data": {
+		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
+		"msgCode": 522
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+9. 确认密码——两次输入的密码不一致
+```
+{
+	"data": {
+		"msg": "两次输入的密码不一致",
+		"msgCode": 523
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+10. 检测验证码是否为空——不为空，验证码错误
+```
+{
+	"data": {
+		"msg": "验证码错误",
+		"msgCode": 503
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+11. 检测手机短信验证码是否为空——短信验证码为空
+```
+{
+	"data": {
+		"msg": "短信验证码为空",
+		"msgCode": 531
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+12. 检测手机短信验证码是否正确——不正确，短信验证码错误
+```
+{
+	"data": {
+		"msg": "短信验证码错误",
+		"msgCode": 532
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功
+```
+{
+	"data": {
+		"id": "",
+		"token": "",
+		"phone": ""
 		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+## 登录
+
+```
+{
+	"data": {
+		"phone": "",
+		"password": "",
+		"code": "",
+		"authCode": ""
 	},
-	"status": "success",
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 501
+	},
+	"status": "warning",
 	"key": "timestamp + md5"
 }
 ```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 502
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检测手机号是否为空——手机号为空
+```
+{
+	"data": {
+		"msg": "手机号不能为空!",
+		"msgCode": 511
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+5. 检测手机号是否已注册——手机号未注册
+```
+{
+	"data": {
+		"msg": "手机号未注册!",
+		"msgCode": 514
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+6. 检测密码是否为空——密码为空
+```
+{
+	"data": {
+		"msg": "密码不能为空",
+		"msgCode": 521
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+7. 登录检测密码是否正确——密码错误
+```
+{
+	"data": {
+		"msg": "密码错误",
+		"msgCode": 524
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+8. 检测账号是否被禁止登陆——账号被禁止登陆
+```
+{
+	"data": {
+		"msg": "账号异常!",
+		"msgCode": 515
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+9. 检测验证码是否为空——不为空，验证码错误
+```
+{
+	"data": {
+		"msg": "验证码错误",
+		"msgCode": 503
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+10. 检测手机短信验证码是否为空——短信验证码为空
+```
+{
+	"data": {
+		"msg": "短信验证码为空",
+		"msgCode": 531
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+11. 检测手机短信验证码是否正确——不正确，短信验证码错误
+```
+{
+	"data": {
+		"msg": "短信验证码错误",
+		"msgCode": 532
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功
+```
+{
+	"data": {
+		"id":"",
+		"token":"",
+		"phone":"",
+		"image":""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+
+
+
+
+
+
+
+
+
 
