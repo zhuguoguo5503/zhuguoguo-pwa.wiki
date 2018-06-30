@@ -313,6 +313,75 @@
 
 
 
+## 添加分类
+
+```
+{
+	"data": {
+		"catalog":[
+			"",
+			"",
+			"",
+			""
+			]},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 501
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 502
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检验填入字符长度是否符合要求——不符合要求（最长8个汉字，允许英文）
+```
+{
+	"data": {
+		"msg": "输入字符长度不符合要求（最长8个汉字，允许英文）!",
+		"msgCode": 551
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
 
 
 
