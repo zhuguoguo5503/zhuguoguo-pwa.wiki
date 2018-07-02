@@ -596,61 +596,7 @@
 	}
 ```
 
-
-### 进入个人中心
-```
-{
-	"data": {	
-		},
-	"url": {
-		"self": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 101
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 102
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检验是否有sharer。如果有则备份，没有则跳过
-
-成功
-```
-{
-	"data": {
-		"favorites":"15"，
-		"history":"32"，
-		"account":"10000¥"
-		},
-	"status":"success",
-	"key": "timestamp + md5"
-	}
-```
-
-### 修改个人信息
+### 进入个人中心——修改个人信息
 ```
 {
 	"data": {
@@ -988,246 +934,12 @@
 ### 进入收藏夹
 ```
 {
-	"store": [{
-			"ID": "",
-			"name": "",
-			"image": "",
-			"address": "",
-			"position": "",
-			"opening": "08:00",
-			"closing": "17:00",
-			"grade": 5.0,
-			"sales": [
-				"",
-				"",
-				"",
-				""
-			],
-			"catalog": "",
-			"subCatalog": ""
-		},
-		{
-			"ID": "",
-			"name": "",
-			"image": "",
-			"address": "",
-			"position": "",
-			"opening": "08:00",
-			"closing": "17:00",
-			"grade": 5.0,
-			"sales": [
-				"",
-				"",
-				"",
-				""
-			],
-			"catalog": "",
-			"subCatalog": ""
-		},
-		{
-			"ID": "",
-			"name": "",
-			"image": "",
-			"address": "",
-			"position": "",
-			"opening": "08:00",
-			"closing": "17:00",
-			"grade": 5.0,
-			"sales": [
-				"",
-				"",
-				"",
-				""
-			],
-			"catalog": "",
-			"subCatalog": ""
-		}
-	],
-	"goods": [{
-			"ID": "1",
-			"name": "1",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-		},
-		{
-			"ID": "1",
-			"name": "1",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-		}, {
-			"ID": "1",
-			"name": "1",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-		}
-	],
-
-	"status": "success",
-	"key": "md5+timestemp"
-}
-```
-
-### 查看收藏的店铺
-```
-{
-	"data": {
-		"storeID": "1",
-		},
-	"url": {
-		"self": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 101
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 102
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检验是否有sharer。如果有则备份，没有则跳过
-
-
-成功
-
-```
-{
-	"data": {
-		"store"：{
-			"ID": "",
-			"name": "",
-			"image": "",
-			"address": "",
-			"position": "",
-			"opening": "08:00",
-			"closing": "17:00",
-			"grade": 5.0,
-			"sales":[
-				"",
-				"",
-				"",
-				""
-				]
-		"catalog": "",
-		"subCatalog": ""
-		},
-	"status":"success",
-	"key": "timestamp + md5"
-	}
-```
-
-### 查看收藏的商品
-```
-{
-	"data": {
-		"goodsID": "1",
-		},
-	"url": {
-		"self": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 101
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 102
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检验是否有sharer。如果有则备份，没有则跳过
-
-
-成功
-
-```
-{
-	"data": {
-		"goods":{
-			"name": "1",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"particular": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			},
-		"catalog": "",
-		"subCatalog": ""
-		},
-	"status":"success",
-	"key": "timestamp + md5"
-	}
-```
-
-### 历史足迹
-```
-{
 	"data": {
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1275,6 +987,162 @@
 			"intro": "xxx",
 			"sales":"",
 			"catalog": "",
+			"subCatalog": ""
+			},
+			{
+			"name": "2",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"intro": "xxx",
+			"sales":"",
+			"catalog": "",
+			"subCatalog": ""
+			},
+			{
+			"name": "3",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"intro": "xxx",
+			"sales":"",
+			"catalog": "",
+			"subCatalog": ""
+			}
+		}],
+		"catalog": "",
+		"subCatalog": ""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+### 查看收藏的商品
+```
+{
+	"data": {
+		"goodsID": "1",
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功
+
+```
+{
+	"data": {
+		"goods":{
+			"name": "1",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"intro": "xxx",
+			"sales":"",
+			"catalog": "",
+			"subCatalog": ""
+			},
+		"catalog": "",
+		"subCatalog": ""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+### 我的足迹
+```
+{
+	"data": {
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+成功
+
+```
+{
+	"data": {
+		"goods":[{
+			"name": "1",
+			"image": "",
+			"sold": "10000",
+			"price": "100¥",
+			"sum": "5000",
+			"intro": "xxx",
+			"sales":"",
 			"subCatalog": "",
 			"time": "未加密的时间戳"
 			},
@@ -1318,7 +1186,9 @@
 		"goodsID":"1"
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1566,7 +1436,9 @@
 	"data": {
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1656,7 +1528,9 @@
 			"ID":"3"
 			}],
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1709,7 +1583,9 @@
 	"data": {
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1794,7 +1670,9 @@
 	"data": {
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1877,7 +1755,9 @@
 	"data": {
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1964,7 +1844,9 @@
 	"data": {
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
