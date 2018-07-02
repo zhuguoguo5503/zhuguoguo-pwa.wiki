@@ -595,8 +595,53 @@
 	"key": "timestamp + md5"
 	}
 ```
+### 进入个人中心——显示余额
+```
+{
+	"data": {
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
 
-### 进入个人中心——修改个人信息
+成功
+```
+{
+	"data": {
+		"account":"￥10000"
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+### 修改个人信息
 ```
 {
 	"data": {
@@ -981,40 +1026,32 @@
 		"goods":[{
 			"name": "1",
 			"image": "",
-			"sold": "10000",
 			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
 			"sales":"",
+			"collections":"500",
 			"catalog": "",
 			"subCatalog": ""
 			},
 			{
 			"name": "2",
 			"image": "",
-			"sold": "10000",
 			"price": "100¥",
-			"sum": "5000",
 			"intro": "xxx",
 			"sales":"",
+			"collections":"500",
 			"catalog": "",
 			"subCatalog": ""
 			},
 			{
 			"name": "3",
 			"image": "",
-			"sold": "10000",
 			"price": "100¥",
-			"sum": "5000",
 			"intro": "xxx",
 			"sales":"",
+			"collections":"500",
 			"catalog": "",
 			"subCatalog": ""
-			}
-		}],
-		"catalog": "",
-		"subCatalog": ""
-		},
+			}],
 	"status":"success",
 	"key": "timestamp + md5"
 	}
@@ -1024,7 +1061,7 @@
 ```
 {
 	"data": {
-		"goodsID": "1",
+		"goodsID": "1"
 		},
 	"url": {
 		"self": "route",
@@ -1070,18 +1107,18 @@
 {
 	"data": {
 		"goods":{
+			"ID": "1"
 			"name": "1",
 			"image": "",
 			"sold": "10000",
 			"price": "100¥",
+			"express": "10¥",
 			"sum": "5000",
 			"intro": "xxx",
 			"sales":"",
 			"catalog": "",
 			"subCatalog": ""
-			},
-		"catalog": "",
-		"subCatalog": ""
+			}
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -1138,21 +1175,16 @@
 		"goods":[{
 			"name": "1",
 			"image": "",
-			"sold": "10000",
 			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
 			"sales":"",
+			"catalog": "",
 			"subCatalog": "",
 			"time": "未加密的时间戳"
 			},
 			{
 			"name": "2",
 			"image": "",
-			"sold": "10000",
 			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
 			"sales":"",
 			"catalog": "",
 			"subCatalog": "",
@@ -1161,18 +1193,12 @@
 			{
 			"name": "3",
 			"image": "",
-			"sold": "10000",
 			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
 			"sales":"",
 			"catalog": "",
 			"subCatalog": "",
 			"time": "未加密的时间戳"
-			}
-		}],
-		"catalog": "",
-		"subCatalog": ""
+			}],
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -1232,6 +1258,7 @@
 			"image": "",
 			"sold": "10000",
 			"price": "100¥",
+			"express": "10¥",
 			"sum": "5000",
 			"intro": "xxx",
 			"sales":"",
@@ -1244,58 +1271,13 @@
 	"key": "timestamp + md5"
 	}
 ```
-### 我的钱包
-```
-{
-	"data": {
-		},
-	"url": {
-		"self": "route"
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 101
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 102
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
 
-
-成功
-
-```
-{
-	"data": {
-		"account":"¥10000"
-		},
-	"status":"success",
-	"key": "timestamp + md5"
-	}
-```
 
 ### 绑定身份证
 ```
 {
 	"data": {
-		"IDname":""，
+		"IDName":""，
 		"IDNumber":""
 		},
 	"url": {
@@ -1376,7 +1358,7 @@
 ```
 {
 	"data": {
-		"IDname":"刘x"，
+		"IDname":"刘xx"，
 		"IDNumber":"123456********1234"
 		},
 	"status":"success",
@@ -1478,35 +1460,44 @@
 {
 	"data": {
 		"goods": [{
-			"ID": "1",
+			"ID": "",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
 			"count": "10",
 			"price": "100",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
-			"status": "待付款",
-			"time": "未加密的时间戳"
+			"status": "待付款"
 		}, {
-			"ID": "2",
+			"ID": "",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
 			"count": "10",
 			"price": "100",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
-			"status": "待付款",
-			"time": "未加密的时间戳"
+			"status": "待付款"
 		}, {
-			"ID": "3",
+			"ID": "",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
 			"count": "10",
 			"price": "100",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
-			"status": "待付款",
-			"time": "未加密的时间戳"
+			"status": "待付款"
 		}]
 
 	},
@@ -1514,18 +1505,48 @@
 	"key": "timestamp + md5"
 }
 ```
-### 付款!!?
+### 付款
 ```
 {
 	"data": {
 		"goods":[{
 			"ID":"1"
+			"name": "1",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 			},
 			{
-			"ID":"2"
+			"ID":"2",
+			"name": "2",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 			},
 			{
-			"ID":"3"
+			"ID":"3",
+			"name": "3",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 			}],
 	"url": {
 		"self": "route",
@@ -1628,9 +1649,13 @@
 			"ID": "1",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
 			"logistics": "",
 			"status": "待收货",
@@ -1639,9 +1664,13 @@
 			"ID": "2",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
 			"logistics": "",
 			"status": "待收货",
@@ -1650,9 +1679,13 @@
 			"ID": "3",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
 			"logistics": "",
 			"status": "待收货",
@@ -1715,9 +1748,13 @@
 			"ID": "1",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
 			"status": "待评价",
 			"time": "未加密的时间戳"
@@ -1725,9 +1762,13 @@
 			"ID": "2",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
 			"status": "待评价",
 			"time": "未加密的时间戳"
@@ -1735,9 +1776,13 @@
 			"ID": "3",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
 			"status": "待评价",
 			"time": "未加密的时间戳"
@@ -1800,34 +1845,43 @@
 			"ID": "1",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
-			"logistics": "",
 			"status": "待退换",
 			"time": "未加密的时间戳"
 		}, {
 			"ID": "2",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
-			"logistics": "",
-			"status": "待退换",
+			"status": "待评价",
 			"time": "未加密的时间戳"
 		}, {
 			"ID": "3",
 			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
 			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
 			"intro": "xxx",
-			"logistics": "",
-			"status": "待退换",
+			"status": "待评价",
 			"time": "未加密的时间戳"
 		}]
 
@@ -1887,41 +1941,50 @@
 	"data": {
 		"goods":[{
 			"ID": "1",
-			"name": "1",
+			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
+			"subCatalog": "xxx",
+			"count": "",
 			"price": "100¥",
-			"count": "10",
-			"intro": "xxx",
+			"express": "10¥",
 			"sales":"",
+			"totalPrice": "1000",
 			"logistics": "",
+			"intro": "xxx",
 			"status": "待付款;待收货;待评价;待退换",
-			"subCatalog": "",
 			"time": "未加密的时间戳"
 			},
 			{
 			"ID": "2",
-			"name": "2",
+			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
+			"subCatalog": "xxx",
+			"count": "",
 			"price": "100¥",
-			"count": "10",
-			"intro": "xxx",
+			"express": "10¥",
 			"sales":"",
+			"totalPrice": "1000",
 			"logistics": "",
+			"intro": "xxx",
 			"status": "待付款;待收货;待评价;待退换",
-			"subCatalog": "",
 			"time": "未加密的时间戳"
 			},
 			{
 			"ID": "3",
-			"name": "3",
+			"name": "xxx",
 			"image": "",
+			"catalog": "xxx",
+			"subCatalog": "xxx",
+			"count": "",
 			"price": "100¥",
-			"count": "10",
-			"intro": "xxx",
+			"express": "10¥",
 			"sales":"",
+			"totalPrice": "1000",
 			"logistics": "",
+			"intro": "xxx",
 			"status": "待付款;待收货;待评价;待退换",
-			"subCatalog": "",
 			"time": "未加密的时间戳"
 			}
 		]},	
