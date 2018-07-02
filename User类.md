@@ -160,15 +160,14 @@
 ```
 
 
-### 登录
+### 密码登录
 
 ```
 {
 	"data": {
 		"phone": "",
 		"password": "",
-		"code": "",
-		"authCode": ""
+		"code": ""
 	},
 	"url": {
 		"self": "route"
@@ -274,7 +273,112 @@
 	"key": "timestamp + md5"
 }
 ```
-10. 检测手机短信验证码是否为空——短信验证码为空
+
+成功
+```
+{
+	"data": {
+		"id":"",
+		"token":"",
+		"phone":"",
+		"nickName":"",
+		"image":""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+### 短信验证码登录
+
+```
+{
+	"data": {
+		"phone": "",
+		"code": "",
+		"authCode": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检测手机号是否为空——手机号为空
+```
+{
+	"data": {
+		"msg": "手机号不能为空!",
+		"msgCode": 111
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+5. 检测手机号是否已注册——手机号未注册
+```
+{
+	"data": {
+		"msg": "手机号未注册!",
+		"msgCode": 114
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+6. 检测账号是否被禁止登陆——账号被禁止登陆
+```
+{
+	"data": {
+		"msg": "账号异常!",
+		"msgCode": 115
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+7. 检测验证码是否为空——不为空，验证码错误
+```
+{
+	"data": {
+		"msg": "验证码错误",
+		"msgCode": 103
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+8. 检测手机短信验证码是否为空——短信验证码为空
 ```
 {
 	"data": {
@@ -285,7 +389,7 @@
 	"key": "timestamp + md5"
 }
 ```
-11. 检测手机短信验证码是否正确——不正确，短信验证码错误
+9. 检测手机短信验证码是否正确——不正确，短信验证码错误
 ```
 {
 	"data": {
@@ -310,6 +414,231 @@
 	"key": "timestamp + md5"
 	}
 ```
+
+
+### 忘记密码
+```
+{
+	"data": {
+		"phone":""	
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3.检测手机号是否为空——手机号为空
+```
+{
+	"data": {
+		"msg": "手机号不能为空!",
+		"msgCode": 111
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检测手机号格式——手机号格式错误
+```
+{
+	"data": {
+		"msg": "手机号格式格式错误!",
+		"msgCode": 112
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+### 短信验证
+```
+{
+	"data": {
+		"authCode": ""	
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检测手机短信验证码是否为空——短信验证码为空
+```
+{
+	"data": {
+		"msg": "短信验证码为空",
+		"msgCode": 131
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检测手机短信验证码是否正确——不正确，短信验证码错误
+```
+{
+	"data": {
+		"msg": "短信验证码错误",
+		"msgCode": 132
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+### 重置密码
+```
+{
+	"data": {
+		"password": "",
+		"passwordConfirm": ""
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检测密码是否为空——密码为空
+```
+{
+	"data": {
+		"msg": "密码不能为空",
+		"msgCode": 121
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检测密码是否符合要求——密码不符合要求
+```
+{
+	"data": {
+		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
+		"msgCode": 122
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 确认密码——两次输入的密码不一致
+```
+{
+	"data": {
+		"msg": "两次输入的密码不一致",
+		"msgCode": 123
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+成功
+```
+{
+	"data": {
+		"token":""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+
+
+
+
+
+
 
 ### 进入个人中心
 ```
