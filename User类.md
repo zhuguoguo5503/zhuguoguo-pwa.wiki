@@ -416,11 +416,12 @@
 ```
 
 
-### 忘记密码
+### 忘记密码——短信验证
 ```
 {
 	"data": {
-		"phone":""	
+		"phone":"",
+		"authCode": ""	
 		},
 	"url": {
 		"self": "route"
@@ -473,51 +474,9 @@
 }
 ```
 
-成功
-```
-{
-	"data": {
-		},
-	"status":"success",
-	"key": "timestamp + md5"
-	}
-```
 
-### 短信验证
-```
-{
-	"data": {
-		"authCode": ""	
-		},
-	"url": {
-		"self": "route"
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 101
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 102
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检测手机短信验证码是否为空——短信验证码为空
+
+5. 检测手机短信验证码是否为空——短信验证码为空
 ```
 {
 	"data": {
@@ -528,7 +487,7 @@
 	"key": "timestamp + md5"
 }
 ```
-4. 检测手机短信验证码是否正确——不正确，短信验证码错误
+6. 检测手机短信验证码是否正确——不正确，短信验证码错误
 ```
 {
 	"data": {
@@ -544,6 +503,9 @@
 ```
 {
 	"data": {
+		"id": "",
+		"token": "",
+		"phone": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -625,19 +587,14 @@
 ```
 {
 	"data": {
-		"token":""
+		"id": "",
+		"token": "",
+		"phone": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
 	}
 ```
-
-
-
-
-
-
-
 
 
 ### 进入个人中心
@@ -697,7 +654,6 @@
 ```
 {
 	"data": {
-		"phone": "",
 		"nickname": "",
 		"image": "",
 		"address": "",
@@ -705,11 +661,6 @@
 		},
 	"url": {
 		"self": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
 	},
 	"key": "timestmap + md5"
 }
@@ -736,20 +687,67 @@
 	"key": "timestamp + md5"
 }
 ```
-3. 检验是否有sharer。如果有则备份，没有则跳过
 
 成功
 ```
 {
 	"data": {
-		"favorites":"15"，
-		"history":"32"，
-		"account":"10000¥"
 		},
 	"status":"success",
 	"key": "timestamp + md5"
 	}
 ```
+
+### 修改密码
+```
+{
+	"data": {
+		"authCode":"",
+		"Password":"",
+		"passwordConfirm": ""
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+
+
 
 ### 进入收藏夹
 ```
