@@ -1389,4 +1389,96 @@
 }
 ```
 
+### 付款
+```
+{
+	"data": {
+		"goods":[{
+			"ID":"1"
+			"name": "1",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
+			},
+			{
+			"ID":"2",
+			"name": "2",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
+			},
+			{
+			"ID":"3",
+			"name": "3",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
+			}],
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+		}
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 201
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 202
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+成功
+
+```
+{
+	"data": {
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
 
