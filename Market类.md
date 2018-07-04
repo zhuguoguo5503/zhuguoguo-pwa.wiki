@@ -56,7 +56,7 @@
 		"image": "",
 		"opening": "08:00",
 		"closing": "17:00",
-		"recycle":"123¥"
+		"recycle":"0.8¥"
 	}, {
 		"ID": 2,
 		"name": "果商",
@@ -64,7 +64,7 @@
 		"image": "",
 		"opening": "08:00",
 		"closing": "17:00",
-		"recycle":"123¥"
+		"recycle":"0.8¥"
 
 	}, {
 		"ID": 1,
@@ -73,7 +73,7 @@
 		"image": "",
 		"opening": "08:00",
 		"closing": "17:00",
-		"recycle":"123¥"
+		"recycle":"0.8¥"
 
 	}],
 	"url": {
