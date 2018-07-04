@@ -22,7 +22,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -33,7 +33,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -110,7 +110,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -121,7 +121,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -197,7 +197,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -208,7 +208,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -286,7 +286,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -297,7 +297,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -375,7 +375,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -386,7 +386,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -443,7 +443,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -454,7 +454,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -500,7 +500,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -511,7 +511,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -524,7 +524,37 @@
 ```
 {
 	"data": {
-		},
+		"article": [{
+			"ID": 1,
+			"title": "xxx",
+			"image": "",
+			"author": "xxx",
+			"forwarder": "",
+			"forwardNum": 100,
+			"praise": 100,
+			"intro": "",
+			"time": "未加密的时间戳"
+		}, {
+			"ID": 2,
+			"title": "xxx",
+			"image": "",
+			"author": "xxx",
+			"forwarder": "",
+			"forwardNum": 100,
+			"praise": 100,
+			"intro": "",
+			"time": "未加密的时间戳"
+		}, {
+			"ID": 3,
+			"title": "xxx",
+			"image": "",
+			"author": "xxx",
+			"forwarder": "",
+			"forwardNum": 100,
+			"praise": 100,
+			"intro": "",
+			"time": "未加密的时间戳"		
+		}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -558,7 +588,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -569,7 +599,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -614,7 +644,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -625,7 +655,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -638,22 +668,27 @@
 ```
 {
 	"data": {
-		"evaluation": [
-			{"name": "",
+		"evaluation": [{
+			"ID": 1,			
+			"name": "",
 			"image": "",
 			"time": "11:11",
 			"position": "",
 			"evaluation": "xxx",
 			"reply": "xxx"
 			},
-			{"name": "",
+			{
+			"ID": 1,
+			"name": "",
 			"image": "",
 			"time": "11:11",
 			"position": "",
 			"evaluation": "xxx",
 			"reply": "xxx"
 			},
-			{"name": "",
+			{
+			"ID": 1,
+			"name": "",
 			"image": "",
 			"time": "11:11",
 			"position": "",
@@ -674,8 +709,8 @@
 {
 	"data": {
 		"title": "",
-		"content": ""
-		"": "",
+		"content": ""，
+		"image": ""
 		},
 	"url": {
 		"self": "route",
@@ -695,7 +730,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0301
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -706,7 +741,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -714,33 +749,126 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
+```
+4. 检测标题是否为空——标题为空
+```
+{
+	"data": {
+		"msg": "标题不能为空",
+		"msgCode": 0361
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测内容是否为空——内容为空
+```
+{
+	"data": {
+		"msg": "内容不能为空",
+		"msgCode": 0362
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+6. 检测内容是否含有违禁成分——含有违禁成分
+```
+{
+	"data": {
+		"msg": "文章内容有违禁成分",
+		"msgCode": 0363
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
 成功
 
 ```
 {
 	"data": {
-		"evaluation": [
-			{"name": "",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"evaluation": "xxx",
-			"reply": "xxx"
-			},
-			{"name": "",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"evaluation": "xxx",
-			"reply": "xxx"
-			},
-			{"name": "",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"evaluation": "xxx",
-			"reply": "xxx"
-			}]
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+## 发表评论
+
+```
+{
+	"data": {
+		"articleID": 1,
+		"evaluation": "",
+		"image": ""
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 0301
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 0302
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+```
+
+4. 检测内容是否为空——内容为空
+```
+{
+	"data": {
+		"msg": "内容不能为空",
+		"msgCode": 0362
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测内容是否含有违禁成分——含有违禁成分
+```
+{
+	"data": {
+		"msg": "文章内容有违禁成分",
+		"msgCode": 0363
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功
+
+```
+{
+	"data": {
 		},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -749,5 +877,83 @@
 
 
 
+## 回复评论
 
+```
+{
+	"data": {
+		"evaluationID": 1,
+		"reply": "",
+		"image": ""
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 0301
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 0302
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
 
+```
+
+4. 检测内容是否为空——内容为空
+```
+{
+	"data": {
+		"msg": "内容不能为空",
+		"msgCode": 0362
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测内容是否含有违禁成分——含有违禁成分
+```
+{
+	"data": {
+		"msg": "文章内容有违禁成分",
+		"msgCode": 0363
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功
+
+```
+{
+	"data": {
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
