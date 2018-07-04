@@ -1,9 +1,10 @@
-## 获取所有果商店铺
+## 获取果商店铺
 
 ```
 {
 	"data": {
-		"position": ""
+		"position": "",
+		"coordinates": ""
 	},
 	"url": {
 		"self": "route",
@@ -88,12 +89,13 @@
 
 
 
-## 获取所有商家店铺
+## 获取商家店铺
 
 ```
 {
 	"data": {
-		"position": ""
+		"position": "",
+		"coordinates": ""
 	},
 	"url": {
 		"self": "route",
@@ -177,7 +179,8 @@
 ```
 {
 	"data": {
-		"fruitererID": 1
+		"fruitererID": 1,
+		"coordinates": ""
 	},
 	"url": {
 		"self": "route",
