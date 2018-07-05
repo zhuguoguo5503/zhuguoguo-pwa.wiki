@@ -416,12 +416,11 @@
 ```
 
 
-### 忘记密码——短信验证
+### 忘记密码
 ```
 {
 	"data": {
-		"phone":"",
-		"authCode": ""	
+		"phone":""	
 		},
 	"url": {
 		"self": "route"
@@ -466,17 +465,63 @@
 ```
 {
 	"data": {
-		"msg": "手机号格式格式错误!",
+		"msg": "手机号格式错误!",
 		"msgCode": 0112
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+5. 向用户手机号码以短信形式发送短信验证码
 
 
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
 
-5. 检测手机短信验证码是否为空——短信验证码为空
+
+### 短信验证
+```
+{
+	"data": {
+		"authCode":""
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 0101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 0102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检测手机短信验证码是否为空——短信验证码为空
 ```
 {
 	"data": {
@@ -487,7 +532,7 @@
 	"key": "timestamp + md5"
 }
 ```
-6. 检测手机短信验证码是否正确——不正确，短信验证码错误
+4. 检测手机短信验证码是否正确——不正确，短信验证码错误
 ```
 {
 	"data": {
@@ -511,7 +556,6 @@
 	"key": "timestamp + md5"
 	}
 ```
-
 
 ### 重置密码
 ```
