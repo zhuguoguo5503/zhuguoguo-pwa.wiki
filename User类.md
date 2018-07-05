@@ -935,7 +935,8 @@
 		"authCode": ""
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -1036,6 +1037,7 @@
 
 
 ### 进入收藏夹
+
 ```
 {
 	"data": {
@@ -1080,34 +1082,36 @@
 成功
 
 ```
+//8个一页
 {
 	"data": {
 		"goods":[{
-			"name": "1",
+			"ID": 1,
+			"name": "",
 			"image": "",
 			"price": "100¥",
 			"sales":"",
-			"collections":"500",
+			"collections":500,
 			"catalog": "",
 			"subCatalog": ""
 			},
 			{
-			"name": "2",
+			"ID": 2,
+			"name": "",
 			"image": "",
 			"price": "100¥",
-			"intro": "xxx",
 			"sales":"",
-			"collections":"500",
+			"collections":500,
 			"catalog": "",
 			"subCatalog": ""
 			},
 			{
-			"name": "3",
+			"ID": 3,
+			"name": "",
 			"image": "",
 			"price": "100¥",
-			"intro": "xxx",
 			"sales":"",
-			"collections":"500",
+			"collections":500,
 			"catalog": "",
 			"subCatalog": ""
 			}],
@@ -1166,9 +1170,10 @@
 {
 	"data": {
 		"goods":{
-			"ID": "1"
-			"name": "1",
+			"ID": 1，
+			"name": "",
 			"image": "",
+			"position": "",
 			"sold": "10000",
 			"price": "100¥",
 			"express": "10¥",
@@ -1229,33 +1234,28 @@
 成功
 
 ```
+//8个一页
 {
 	"data": {
 		"goods":[{
-			"name": "1",
+			"ID": 1,
+			"name": "",
 			"image": "",
 			"price": "100¥",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": "",
 			"time": "未加密的时间戳"
 			},
 			{
-			"name": "2",
+			"ID": 2,
+			"name": "",
 			"image": "",
 			"price": "100¥",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": "",
 			"time": "未加密的时间戳"
 			},
 			{
-			"name": "3",
+			"ID": 3,
+			"name": "",
 			"image": "",
 			"price": "100¥",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": "",
 			"time": "未加密的时间戳"
 			}],
 		},
@@ -1268,7 +1268,7 @@
 ```
 {
 	"data": {
-		"goodsID":"1"
+		"goodsID":1
 		},
 	"url": {
 		"self": "route",
@@ -1313,17 +1313,18 @@
 {
 	"data": {
 		"goods":{
-			"name": "1",
+			"ID": 1，
+			"name": "",
 			"image": "",
-			"sold": "10000",
+			"position": "",
+			"sold": 10000,
 			"price": "100¥",
 			"express": "10¥",
-			"sum": "5000",
+			"sum": 5000,
 			"intro": "xxx",
 			"sales":"",
 			"catalog": "",
-			"subCatalog": "",
-			"time": "未加密的时间戳"
+			"subCatalog": ""
 			}
 		},
 	"status":"success",
@@ -1340,7 +1341,8 @@
 		"IDNumber":""
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -1432,7 +1434,8 @@
 		"address":""
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -1519,8 +1522,8 @@
 {
 	"data": {
 		"goods": [{
-			"ID": "",
-			"name": "xxx",
+			"ID": 1,
+			"name": "",
 			"image": "",
 			"catalog": "xxx",
 			"subCatalog": "xxx",
@@ -1532,8 +1535,8 @@
 			"intro": "xxx",
 			"status": "待付款"
 		}, {
-			"ID": "",
-			"name": "xxx",
+			"ID": 2
+			"name": "",
 			"image": "",
 			"catalog": "xxx",
 			"subCatalog": "xxx",
@@ -1545,8 +1548,8 @@
 			"intro": "xxx",
 			"status": "待付款"
 		}, {
-			"ID": "",
-			"name": "xxx",
+			"ID": 3,
+			"name": "",
 			"image": "",
 			"catalog": "xxx",
 			"subCatalog": "xxx",
