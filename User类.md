@@ -24,7 +24,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -35,7 +35,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -50,7 +50,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 111
+		"msgCode": 0111
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -61,7 +61,7 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 112
+		"msgCode": 0112
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -72,7 +72,7 @@
 {
 	"data": {
 		"msg": "手机号已被注册!",
-		"msgCode": 113
+		"msgCode": 0113
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -84,7 +84,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 121
+		"msgCode": 0121
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -95,7 +95,7 @@
 {
 	"data": {
 		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 122
+		"msgCode": 0122
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -106,7 +106,7 @@
 {
 	"data": {
 		"msg": "两次输入的密码不一致",
-		"msgCode": 123
+		"msgCode": 0123
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -117,7 +117,7 @@
 {
 	"data": {
 		"msg": "验证码错误",
-		"msgCode": 103
+		"msgCode": 0103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -129,7 +129,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 131
+		"msgCode": 0131
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -140,7 +140,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 132
+		"msgCode": 0132
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -185,7 +185,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -196,7 +196,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -209,7 +209,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 111
+		"msgCode": 0111
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -221,7 +221,7 @@
 {
 	"data": {
 		"msg": "手机号未注册!",
-		"msgCode": 114
+		"msgCode": 0114
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -233,7 +233,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 121
+		"msgCode": 0121
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -245,7 +245,7 @@
 {
 	"data": {
 		"msg": "密码错误",
-		"msgCode": 124
+		"msgCode": 0124
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -256,7 +256,7 @@
 {
 	"data": {
 		"msg": "账号异常!",
-		"msgCode": 115
+		"msgCode": 0115
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -267,7 +267,7 @@
 {
 	"data": {
 		"msg": "验证码错误",
-		"msgCode": 103
+		"msgCode": 0103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -314,7 +314,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -325,7 +325,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -338,7 +338,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 111
+		"msgCode": 0111
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -350,7 +350,7 @@
 {
 	"data": {
 		"msg": "手机号未注册!",
-		"msgCode": 114
+		"msgCode": 0114
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -361,7 +361,7 @@
 {
 	"data": {
 		"msg": "账号异常!",
-		"msgCode": 115
+		"msgCode": 0115
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -372,7 +372,7 @@
 {
 	"data": {
 		"msg": "验证码错误",
-		"msgCode": 103
+		"msgCode": 0103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -383,7 +383,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 131
+		"msgCode": 0131
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -394,7 +394,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 132
+		"msgCode": 0132
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -434,7 +434,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -445,7 +445,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -456,7 +456,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 111
+		"msgCode": 0111
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -467,7 +467,7 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 112
+		"msgCode": 0112
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -481,7 +481,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 131
+		"msgCode": 0131
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -492,7 +492,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 132
+		"msgCode": 0132
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -531,7 +531,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -542,7 +542,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -553,7 +553,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 121
+		"msgCode": 0121
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -564,7 +564,7 @@
 {
 	"data": {
 		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 122
+		"msgCode": 0122
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -575,7 +575,7 @@
 {
 	"data": {
 		"msg": "两次输入的密码不一致",
-		"msgCode": 123
+		"msgCode": 0123
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -597,6 +597,7 @@
 ```
 ### 进入个人中心——显示余额
 ```
+
 {
 	"data": {
 		},
@@ -611,7 +612,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -622,7 +623,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -662,7 +663,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -673,7 +674,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -709,7 +710,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -720,7 +721,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -732,7 +733,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 121
+		"msgCode": 0121
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -743,7 +744,7 @@
 {
 	"data": {
 		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 122
+		"msgCode": 0122
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -755,7 +756,7 @@
 {
 	"data": {
 		"msg": "两次输入的密码不一致",
-		"msgCode": 123
+		"msgCode": 0123
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -767,7 +768,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 131
+		"msgCode": 0131
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -778,7 +779,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 132
+		"msgCode": 0132
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -815,7 +816,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -826,7 +827,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -837,7 +838,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 131
+		"msgCode": 0131
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -848,7 +849,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 132
+		"msgCode": 0132
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -886,7 +887,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -897,7 +898,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -908,7 +909,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 111
+		"msgCode": 0111
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -919,7 +920,7 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 112
+		"msgCode": 0112
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -930,7 +931,7 @@
 {
 	"data": {
 		"msg": "手机号已被注册!",
-		"msgCode": 113
+		"msgCode": 0113
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -942,7 +943,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 131
+		"msgCode": 0131
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -953,7 +954,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 132
+		"msgCode": 0132
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -999,7 +1000,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1010,7 +1011,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1081,7 +1082,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1092,7 +1093,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1148,7 +1149,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1159,7 +1160,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1229,7 +1230,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1240,7 +1241,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1291,7 +1292,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1302,7 +1303,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1313,7 +1314,7 @@
 {
 	"data": {
 		"msg": "身份证姓名不能为空!",
-		"msgCode": 141
+		"msgCode": 0141
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1325,7 +1326,7 @@
 {
 	"data": {
 		"msg": "身份证号码不能为空!",
-		"msgCode": 142
+		"msgCode": 0142
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1336,7 +1337,7 @@
 {
 	"data": {
 		"msg": "身份证姓名和号码不相符!",
-		"msgCode": 143
+		"msgCode": 0143
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1346,7 +1347,7 @@
 {
 	"data": {
 		"msg": "验证码错误",
-		"msgCode": 103
+		"msgCode": 0103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1383,7 +1384,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1394,7 +1395,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1435,7 +1436,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1446,7 +1447,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1567,7 +1568,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1578,7 +1579,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1621,7 +1622,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1632,7 +1633,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1720,7 +1721,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1731,7 +1732,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1817,7 +1818,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1828,7 +1829,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1915,7 +1916,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1926,7 +1927,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -2009,7 +2010,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 101
+		"msgCode": 0101
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -2020,7 +2021,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 102
+		"msgCode": 0102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
