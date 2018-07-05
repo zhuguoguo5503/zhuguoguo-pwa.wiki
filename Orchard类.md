@@ -5,7 +5,9 @@
 		"id": 1
 	},
 	"url": {
-		"self": ""
+		"self": "",
+		"next": "",
+		"pre": ""
 	},
 	"sharer": {
 		"angle": "",
@@ -85,7 +87,9 @@
 		"id": 1
 	},
 	"url": {
-		"self": ""
+		"self": "",
+		"next": "",
+		"pre": ""
 	},
 	"sharer": {
 		"angle": "",
