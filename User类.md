@@ -1431,7 +1431,7 @@
 ```
 {
 	"data": {
-		"address":""
+		"address": ""
 		},
 	"url": {
 		"self": "route",
@@ -2113,6 +2113,8 @@
 }
 ```
 
+
+
 ### 待评价
 ```
 {
@@ -2272,6 +2274,7 @@
 			"intro": "xxx",
 			"status": "待退换",
 			"time": "未加密的时间戳"
+			"reason": ""
 		}, {
 			"ID": 2,
 			"name": "",
@@ -2286,6 +2289,7 @@
 			"intro": "xxx",
 			"status": "待退换",
 			"time": "未加密的时间戳"
+			"reason": ""
 		}, {
 			"ID": 3,
 			"name": "",
@@ -2300,12 +2304,61 @@
 			"intro": "xxx",
 			"status": "待退换",
 			"time": "未加密的时间戳"
+			"reason": ""
 		}]
 	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
+
+### 申请仲裁（联系果果客服）
+
+```
+{
+	"data": {
+		"id": 1,
+		"position": ""
+			},
+	"url": {
+		"next": "route"
+	},
+	"key": "timestmap + md5"
+		}
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 0101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 0102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功
+```
+{
+	"data": {
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
 
 
 ### 所有订单
