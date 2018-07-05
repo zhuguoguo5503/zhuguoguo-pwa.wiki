@@ -170,7 +170,9 @@
 		"code": ""
 	},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -299,7 +301,9 @@
 		"authCode": ""
 	},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -423,7 +427,9 @@
 		"phone":""	
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -490,7 +496,9 @@
 ```
 {
 	"data": {
-		"authCode":""
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 		},
 	"url": {
 		"self": "route"
@@ -565,7 +573,8 @@
 		"passwordConfirm": ""
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -646,7 +655,8 @@
 	"data": {
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -697,7 +707,8 @@
 		"sex": ""
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -744,7 +755,8 @@
 		"authCode":""
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -843,14 +855,16 @@
 ```
 
 
-### 修改手机号——短信验证
+### 修改手机号（需短信验证）
 ```
 {
 	"data": {
 		"authCode":""
 		},
 	"url": {
-		"self": "route"
+		"self": "route",
+		"next": "route",
+		"pre": "route"
 	},
 	"key": "timestmap + md5"
 }
