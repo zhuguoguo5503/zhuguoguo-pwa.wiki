@@ -84,13 +84,89 @@
 }
 ```
 
-
-## 获取关注文章列表
+## 获取关注作者名单
 
 ```
 {
 	"data": {
-		"id": 1
+		"userID": 1
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 3001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 3002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+4. 检测是否已经登录，没有登录则弹出提示登录界面，已经登录则跳过
+
+
+成功
+
+```
+{
+	"data": {
+		"author": [{
+			"ID": 1,
+			"image": "",
+			"intro": "",
+			"articleNum": ""
+		}, {
+			"ID": 2,
+			"image": "",
+			"intro": "",
+			"articleNum": ""
+		}, {
+			"ID": 3,
+			"image": "",
+			"intro": "",
+			"articleNum": ""
+		}]
+
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+
+
+
+## 获取关注作者文章列表
+
+```
+{
+	"data": {
+		"authorID": 1
 		},
 	"url": {
 		"self": "route",
@@ -355,7 +431,7 @@
 ```
 {
 	"data": {
-		"id": 1
+		"articleID": 1
 		},
 	"url": {
 		"self": "route",
@@ -400,7 +476,6 @@
 {
 	"data": {
 		"article": {
-			"ID": 1,
 			"title": "xxx",
 			"image": "",
 			"author": "xxx",
@@ -669,8 +744,8 @@
 {
 	"data": {
 		"evaluation": [{
-			"ID": 1,			
-			"name": "",
+			"userID": 1,			
+			"userName": "",
 			"image": "",
 			"time": "11:11",
 			"position": "",
@@ -678,8 +753,8 @@
 			"reply": "xxx"
 			},
 			{
-			"ID": 1,
-			"name": "",
+			"userID": 1,
+			"userName": "",
 			"image": "",
 			"time": "11:11",
 			"position": "",
@@ -687,8 +762,8 @@
 			"reply": "xxx"
 			},
 			{
-			"ID": 1,
-			"name": "",
+			"userID": 1,
+			"userName": "",
 			"image": "",
 			"time": "11:11",
 			"position": "",
