@@ -189,6 +189,7 @@
 		"opening": "08:00",
 		"closing": "17:00",
 		"grade": 5.0,
+		"sold": 10000,
 		"sales":[
 			"",
 			"",
@@ -206,6 +207,7 @@
 		"opening": "08:00",
 		"closing": "17:00",
 		"grade": 5.0,
+		"sold": 10000,
 		"sales":[
 			"",
 			"",
@@ -223,6 +225,7 @@
 		"opening": "08:00",
 		"closing": "17:00",
 		"grade": 5.0,
+		"sold": 10000,
 		"sales":[
 			"",
 			"",
@@ -247,7 +250,7 @@
 ```
 {
 	"data": {
-		"storeID": "1",
+		"storeID": 1,
 		"position": ""
 	},
 	"url": {
@@ -302,7 +305,8 @@
 			"position": "",
 			"opening": "08:00",
 			"closing": "17:00",
-			"sold": "10000",
+			"sold": 10000,
+			"intro": "",
 			"grade": 5.0,
 			"sales": [
 				"",
@@ -344,7 +348,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0101
+		"msgCode": 0201
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -355,7 +359,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0102
+		"msgCode": 0202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -377,7 +381,7 @@
 ```
 {
 	"data": {
-		"storeID": "1",
+		"storeID": 1
 	},
 	"url": {
 		"self": "route",
@@ -424,31 +428,37 @@
 {
 	"data": {
 	"evaluation": [
-			{"name": "111",
+			{
+			"name": "",
 			"image": "",
 			"time": "11:11",
 			"position": "",
-			"grade": "5.0",
+			"grade": 5.0,
 			"evaluation": "xxx",
 			"reply": "xxx",
-			"catalog": ""},
-			{"name": "222",
+			"catalog": ""
+			},
+			{
+			"name": "",
 			"image": "",
 			"time": "12:12",
 			"position": "",
-			"grade": "4.0",
+			"grade": 4.0,
 			"evaluation": "xxx",
 			"reply": "xxx",
-			"catalog": ""},
-			{"name": "333",
+			"catalog": ""
+			},
+			{
+			"name": "",
 			"image": "",
 			"time": "13:13",
 			"position": "",
-			"grade": "3.0",
+			"grade": 3.0,
 			"evaluation": "xxx",
 			"reply": "xxx",
-			"catalog": ""}
-		],
+			"catalog": ""
+			}
+		]},
 	"url": {
 		"self": "route",
 		"next": "route",
