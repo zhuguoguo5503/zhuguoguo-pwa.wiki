@@ -2212,6 +2212,63 @@
 }
 ```
 
+
+### 发表评价
+```
+{
+	"data": {
+		"goodsID": 1,
+		"grade": "",
+		"evaluation": ""
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 0101
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 0102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+成功
+
+```
+{
+	"data": {
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
 ### 退换售后
 ```
 {
@@ -2273,7 +2330,7 @@
 			"totalPrice": "1000¥",
 			"intro": "xxx",
 			"status": "待退换",
-			"time": "未加密的时间戳"
+			"time": "未加密的时间戳"，
 			"reason": ""
 		}, {
 			"ID": 2,
@@ -2288,7 +2345,7 @@
 			"totalPrice": "1000¥",
 			"intro": "xxx",
 			"status": "待退换",
-			"time": "未加密的时间戳"
+			"time": "未加密的时间戳"，
 			"reason": ""
 		}, {
 			"ID": 3,
@@ -2300,10 +2357,10 @@
 			"price": "100¥",
 			"express": "10¥",
 			"sales":"",
-			"totalPrice": "1000人民币",
+			"totalPrice": "1000¥",
 			"intro": "xxx",
 			"status": "待退换",
-			"time": "未加密的时间戳"
+			"time": "未加密的时间戳"，
 			"reason": ""
 		}]
 	},
@@ -2409,8 +2466,8 @@
 {
 	"data": {
 		"goods":[{
-			"ID": "1",
-			"name": "xxx",
+			"ID": 1,
+			"name": "",
 			"image": "",
 			"catalog": "xxx",
 			"subCatalog": "xxx",
@@ -2418,15 +2475,15 @@
 			"price": "100¥",
 			"express": "10¥",
 			"sales":"",
-			"totalPrice": "1000",
+			"totalPrice": "1000¥",
 			"logistics": "",
 			"intro": "xxx",
 			"status": "待付款;待收货;待评价;待退换",
 			"time": "未加密的时间戳"
 			},
 			{
-			"ID": "2",
-			"name": "xxx",
+			"ID": 2,
+			"name": "",
 			"image": "",
 			"catalog": "xxx",
 			"subCatalog": "xxx",
@@ -2434,15 +2491,15 @@
 			"price": "100¥",
 			"express": "10¥",
 			"sales":"",
-			"totalPrice": "1000",
+			"totalPrice": "1000¥",
 			"logistics": "",
 			"intro": "xxx",
 			"status": "待付款;待收货;待评价;待退换",
 			"time": "未加密的时间戳"
 			},
 			{
-			"ID": "3",
-			"name": "xxx",
+			"ID": 3,
+			"name": "",
 			"image": "",
 			"catalog": "xxx",
 			"subCatalog": "xxx",
@@ -2450,7 +2507,7 @@
 			"price": "100¥",
 			"express": "10¥",
 			"sales":"",
-			"totalPrice": "1000",
+			"totalPrice": "1000¥",
 			"logistics": "",
 			"intro": "xxx",
 			"status": "待付款;待收货;待评价;待退换",
