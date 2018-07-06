@@ -24,7 +24,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 501
+		"msgCode": 5001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -35,7 +35,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 502
+		"msgCode": 5002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -50,7 +50,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 511
+		"msgCode": 5101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -61,7 +61,7 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 512
+		"msgCode": 5102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -72,7 +72,7 @@
 {
 	"data": {
 		"msg": "手机号已被注册!",
-		"msgCode": 513
+		"msgCode": 5103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -84,7 +84,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 521
+		"msgCode": 5201
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -95,7 +95,7 @@
 {
 	"data": {
 		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 522
+		"msgCode": 5202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -106,7 +106,7 @@
 {
 	"data": {
 		"msg": "两次输入的密码不一致",
-		"msgCode": 523
+		"msgCode": 5203
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -117,7 +117,7 @@
 {
 	"data": {
 		"msg": "验证码错误",
-		"msgCode": 503
+		"msgCode": 5003
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -129,7 +129,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 531
+		"msgCode": 5301
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -140,7 +140,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 532
+		"msgCode": 5302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -186,7 +186,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 501
+		"msgCode": 5001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -197,7 +197,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 502
+		"msgCode": 5002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -210,7 +210,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 511
+		"msgCode": 5101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -222,7 +222,7 @@
 {
 	"data": {
 		"msg": "手机号未注册!",
-		"msgCode": 514
+		"msgCode": 5104
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -234,7 +234,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 521
+		"msgCode": 5201
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -246,7 +246,7 @@
 {
 	"data": {
 		"msg": "密码错误",
-		"msgCode": 524
+		"msgCode": 5204
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -257,7 +257,7 @@
 {
 	"data": {
 		"msg": "账号异常!",
-		"msgCode": 515
+		"msgCode": 5105
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -268,7 +268,7 @@
 {
 	"data": {
 		"msg": "验证码错误",
-		"msgCode": 503
+		"msgCode": 5003
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -279,7 +279,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 531
+		"msgCode": 5301
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -290,7 +290,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 532
+		"msgCode": 5302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -340,7 +340,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 501
+		"msgCode": 5001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -351,7 +351,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 502
+		"msgCode": 5002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -364,7 +364,7 @@
 {
 	"data": {
 		"msg": "输入字符长度不符合要求（最长8个汉字，允许英文）!",
-		"msgCode": 551
+		"msgCode": 5501
 	},
 	"status": "error",
 	"key": "timestamp + md5"
