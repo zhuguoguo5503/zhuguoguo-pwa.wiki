@@ -323,9 +323,7 @@
 		"goodsID": 1
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -341,7 +339,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -353,7 +351,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -408,13 +406,10 @@
 ```
 {
 	"data": {
-		"storeID": 1，
-		"position": ""
+		"id": 1
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -430,7 +425,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -442,7 +437,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -455,17 +450,12 @@
 ```
 {
 	"data": [
-		"",
-		"",
-		"",
-		"",
-		""	
-		],
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-		},
+		"XXX",
+		"XXX",
+		"XXX",
+		"XXX",
+		"XXX"	
+	],
 	"status": "success",
 	"key": "timestamp + md5"
 		
@@ -476,14 +466,11 @@
 ```
 {
 	"data": {
-		"storeID": 1，
-		"position": "",
-		"catalogLevelOne": ""
+		"id": 1，
+		"catalog": ""
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -499,7 +486,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -511,7 +498,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -529,12 +516,7 @@
 		"蓝",
 		"绿",
 		"紫"	
-		],
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-		},
+	],
 	"status": "success",
 	"key": "timestamp + md5"
 		
@@ -545,13 +527,10 @@
 ```
 {
 	"data": {
-		"storeID": 1，
-		"position": ""
+		"id": 1
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -567,7 +546,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -579,7 +558,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -591,49 +570,45 @@
 成功：
 ```
 {
-	"data": {
-		"goods":[{
-			"name": "1",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"name": "2",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"name": "3",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			}
-		}],
+	"data": [{
+		"name": "1",
+		"image": "",
+		"sold": "10000",
+		"price": "100¥",
+		"sum": "5000",
+		"description": "xxx",
+		"grade": 4.5,
+		"sales":"",
+		"catalog": "",
+		"subCatalog": ""
+	},{
+		"name": "2",
+		"image": "",
+		"sold": "10000",
+		"price": "100¥",
+		"sum": "5000",
+		"description": "xxx",
+		"grade": 4.5,
+		"sales":"",
+		"catalog": "",
+		"subCatalog": ""
+	},{
+		"name": "3",
+		"image": "",
+		"sold": "10000",
+		"price": "100¥",
+		"sum": "5000",
+		"description": "xxx",
+		"grade": 4.5,
+		"sales":"",
+		"catalog": "",
+		"subCatalog": ""
+	}],
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 		},
 	"status": "success",
-	"key": "timestamp + md5"	
-		}
+	"key": "timestamp + md5"
 }
 ```
 
@@ -641,13 +616,11 @@
 ```
 {
 	"data": {
-		"storeID": 1，
+		"id": 1，
 		"catalog": ""
 		},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -663,7 +636,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -675,7 +648,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -687,65 +660,59 @@
 成功：
 ```
 {
-	"data": {
-		"goods":[{
-			"ID": 1,
-			"name": "",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"ID": 2,
-			"name": "",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"ID": 3,
-			"name": "",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			}
-		}],
+	"data": [{
+		"ID": 1,
+		"name": "",
+		"image": "",
+		"sold": "10000",
+		"price": "100¥",
+		"sum": "5000",
+		"description": "xxx",
+		"grade": 3.5,
+		"sales":"",
+		"catalog": "",
+		"subCatalog": ""
+	},{
+		"ID": 2,
+		"name": "",
+		"image": "",
+		"sold": "10000",
+		"price": "100¥",
+		"sum": "5000",
+		"description": "xxx",
+		"grade": 3.5,
+		"sales":"",
+		"catalog": "",
+		"subCatalog": ""
+	},{
+		"ID": 3,
+		"name": "",
+		"image": "",
+		"sold": "10000",
+		"price": "100¥",
+		"sum": "5000",
+		"description": "xxx",
+		"grade": 3.5,
+		"sales":"",
+		"catalog": "",
+		"subCatalog": ""
+	}],
 	"url": {
 		"self": "route",
 		"next": "route",
 		"pre": "route"
 		},
 	"status": "success",
-	"key": "timestamp + md5"	
-		}
+	"key": "timestamp + md5"
 }
 ```
 
 ## 成长值上限检测
 ```
 {
-	"data": {
-		"userID": 1
-		},
+	"data": {},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -761,7 +728,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -773,7 +740,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -788,159 +755,27 @@
 成功：
 ```
 {
-	"data": {
-		"fruitExp": "+1"
-		}，
+	"data": {},
 	"url": {
 		"self": "route",
 		"next": "route",
 		"pre": "route"
 		},
 	"status": "success",
-	"key": "timestamp + md5"	
-		}
+	"key": "timestamp + md5"
 }
 ```
-
-
-
-
-
-
-
-
-## 获取商品信息（进入店铺）
-
+失败：
 ```
 {
-	"data": {
-		"goodsID": 1
-		},
+	"data": {},
 	"url": {
 		"self": "route",
 		"next": "route",
 		"pre": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 2001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 2002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-
-3. 检验是否有sharer。如果有则备份，没有则跳过
-
-成功：
-```
-{
-	"data":{
-	"goods":{
-		"name": "",
-		"image": "",
-		"sold": 10000,
-		"price": "100¥",
-		"express": "10¥",
-		"sales":"",
-		"sum": "5000",
-		"intro": "xxx",
-		"catalog": "",
-		"subCatalog": ""
 		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
-	"status": "success",
+	"status": "fail",
 	"key": "timestamp + md5"
-	}
-}
-```
-
-## 验证登录状态
-
-```
-{
-	"data": {
-		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 2001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 2002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-
-3. 检验是否有sharer。如果有则备份，没有则跳过
-4. 检测是否已经登录，已经登录，跳过，没有登录——弹出登录界面
-
-成功：
-```
-{
-	"data":{
-		},
-	"url": {
-		"self": "route"
-	},
-	"status": "success",
-	"key": "timestamp + md5"
-	}
 }
 ```
 
@@ -949,24 +784,9 @@
 ```
 {
 	"data": {
-		"userID": 1,
-		"goods"：{
-			"ID": 1，
-			"name": "",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"intro": "xxx",
-			"catalog": "",
-			"subCatalog": """
-		},
+		"id": 1
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -982,7 +802,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -994,7 +814,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1002,18 +822,11 @@
 ```
 
 3. 检验是否有sharer。如果有则备份，没有则跳过
-4. 检验登录状态，没有登录弹出登录页面
 
 成功：
 ```
 {
-	"data": {
-		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -1023,24 +836,10 @@
 ```
 {
 	"data": {
-		"goods":{
-			"ID": 1，
-			"name": "",
-			"image": "",
-			"sold": "10000",
-			"price": "100¥",
-			"express": "10¥",
-			"sum": "5000",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			}
-		},
+		"id": 1
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1056,7 +855,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1068,28 +867,19 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-3. 检验登录状态，已经登录跳转生成订单，没有登录则弹出登录页面
-4. 检验是否有sharer。如果有则备份，没有则跳过
-5. 生成二维码链接，并向手机请求打开用户想要分享的软件（微信、微博）
+3. 检验是否有sharer。如果有则备份，没有则跳过
+4. 生成二维码链接，并向手机请求打开用户想要分享的软件（微信、微博）
 
 成功：
 ```
 {
-	"data": {
-		"image": "",
-		"QRCode": ""
-		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -1099,23 +889,10 @@
 ```
 {
 	"data": {
-		"goods":{
-			"ID": 1,
-			"name": "1",
-			"image": "",
-			"sold": 10000,
-			"price": "100¥",
-			"express": "10¥",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			}
-		},
+		"id": 1
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1131,7 +908,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1143,7 +920,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1151,33 +928,34 @@
 ```
 
 3. 检验是否有sharer。如果有则备份，没有则跳过
-4. 检验登录状态，没有登录弹出登录页面
 
 成功：
 ```
 {
-	"data": {
-		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
 
-## 购买
+## 直接购买(生成订单)
 ```
 {
-	"data": {
-		"userID": 1
-		},
+	"data": [
+		"id": 1,
+		"name": "",
+		"image": "",
+		"count": "",
+		"price": "100¥",
+		"express": "10¥",
+		"sales":"",
+		"totalPrice": "1000",
+		"intro": "xxx",
+		"catalog": "",
+		"subCatalog": ""
+	],
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1193,7 +971,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1205,7 +983,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1213,73 +991,63 @@
 ```
 
 3. 检验是否有sharer。如果有则备份，没有则跳过
-4. 检验登录状态，已经登录跳转生成订单，没有登录则弹出登录页面
 
 成功：
 ```
 {
 	"data": {
+		"id": 1
+		"order": 123
 		},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
-
-
-
-## 生成订单
+## 购物车购买(生成订单)
 ```
 {
 	"data": {
-		"goods":[{
-			"ID": 1,
+		"goods": [{
+			"id": 1,
 			"name": "",
 			"image": "",
 			"count": "",
 			"price": "100¥",
 			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"intro": "xxx",
+			"sales": "",
+			"descriptioin": "xxx",
 			"catalog": "",
 			"subCatalog": ""
-			},
-			{
-			"ID": 2,
+		}, {
+			"id": 1,
 			"name": "",
 			"image": "",
 			"count": "",
 			"price": "100¥",
 			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"intro": "xxx",
+			"sales": "",
+			"descriptioin": "xxx",
 			"catalog": "",
 			"subCatalog": ""
-			},
-			{
-			"ID": 3,
+		}, {
+			"id": 1,
 			"name": "",
 			"image": "",
 			"count": "",
 			"price": "100¥",
 			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"intro": "xxx",
+			"sales": "",
+			"descriptioin": "xxx",
 			"catalog": "",
 			"subCatalog": ""
-			}]
-		},
+		}],
+		"priceSum": 1234
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1295,7 +1063,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1307,7 +1075,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1320,29 +1088,25 @@
 ```
 {
 	"data": {
-		"order": ""
+		"id": 1
+		"order": 123
 		},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
-
 ### 付款
 ```
 {
 	"data": {
-		"userID": 1,
-		"order": ""
+		"id": 1
+		"order": 123
 		},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1350,7 +1114,6 @@
 		"second": ""
 	},
 	"key": "timestmap + md5"
-		}
 }
 ```
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
@@ -1358,7 +1121,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1369,7 +1132,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1381,9 +1144,7 @@
 
 ```
 {
-	"data": {
-		"msg": "付款成功"
-		},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
