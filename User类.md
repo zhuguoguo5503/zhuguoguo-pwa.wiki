@@ -375,11 +375,13 @@
 ```
 {
 	"data": {
-		"id":"",
-		"token":"",
-		"phone":"",
-		"nickName":"",
-		"image":""
+		"id": "",
+		"token": "",
+		"balance": "10000¥",
+		"friendsNum": 50,
+		"phone": "",
+		"nickName": "",
+		"image": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -505,6 +507,8 @@
 	"data": {
 		"id":"",
 		"token":"",
+		"balance": "10000¥",
+		"friendsNum": 50,
 		"phone":"",
 		"nickName":"",
 		"image":""
@@ -2472,7 +2476,8 @@
 {
 	"data": {
 		"id": 1,
-		"position": ""
+		"position": "",
+		"order": ""
 			},
 	"url": {
 		"next": "route"
