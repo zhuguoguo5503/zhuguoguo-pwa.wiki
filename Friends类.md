@@ -22,7 +22,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -33,7 +33,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -109,7 +109,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -120,7 +120,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -186,7 +186,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -197,7 +197,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -273,7 +273,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -284,7 +284,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -362,7 +362,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -373,7 +373,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -451,7 +451,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -462,7 +462,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -518,7 +518,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -529,7 +529,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -575,7 +575,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -586,7 +586,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -663,7 +663,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -674,7 +674,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -719,7 +719,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -730,7 +730,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -805,7 +805,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -816,7 +816,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -830,7 +830,7 @@
 {
 	"data": {
 		"msg": "标题不能为空",
-		"msgCode": 3601
+		"msgCode": 1601
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -841,7 +841,7 @@
 {
 	"data": {
 		"msg": "内容不能为空",
-		"msgCode": 3602
+		"msgCode": 1602
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -852,7 +852,7 @@
 {
 	"data": {
 		"msg": "文章内容有违禁成分",
-		"msgCode": 3603
+		"msgCode": 1603
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -896,7 +896,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -907,7 +907,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -921,7 +921,7 @@
 {
 	"data": {
 		"msg": "内容不能为空",
-		"msgCode": 3602
+		"msgCode": 1602
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -932,7 +932,7 @@
 {
 	"data": {
 		"msg": "文章内容有违禁成分",
-		"msgCode": 3603
+		"msgCode": 1603
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -978,7 +978,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 3001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -989,7 +989,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 3002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1003,7 +1003,7 @@
 {
 	"data": {
 		"msg": "内容不能为空",
-		"msgCode": 3602
+		"msgCode": 1602
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1014,7 +1014,7 @@
 {
 	"data": {
 		"msg": "文章内容有违禁成分",
-		"msgCode": 3603
+		"msgCode": 1603
 	},
 	"status": "error",
 	"key": "timestamp + md5"
