@@ -1,13 +1,9 @@
 ## 获取所有粉丝及果友
 ```
 {
-	"data": {
-		"id": 1
-	},
+	"data": {},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angle": "",
@@ -23,7 +19,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -35,7 +31,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -80,16 +76,14 @@
 }
 ```
 
-## 进入粉丝和果友果园
+## 进入粉丝或果友果园
 ```
 {
 	"data": {
 		"id": 1
 	},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angle": "",
@@ -105,7 +99,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -117,7 +111,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -136,28 +130,17 @@
 		"fruitSurplus": 10,
 		"treeLevel": 1,
 		"relation": "friend；follower"
-	}
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
 	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
-
-
 ## 获取果子数量
 ```
 {
-	"data": {
-		"id": 1
-	},
+	"data": {},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angel": "",
@@ -173,7 +156,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -185,15 +168,13 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-
 3. 检测是否有sharer。有则备份，无则跳过
-
 成功：
 ```
 {
@@ -201,201 +182,11 @@
 		"fruitSum": 777,
 		"fruitSurplus": 10,
 		"fruitRipe": 10,
-		"fruitUnripe": 10
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"fruitUnripe": 10,
+		"treeEXP": 111,
+		"fruitEXP": 4
 	},
 	"status": "success",
-	"key": "timestamp + md5"
-}
-```
-
-
-
-## 获取天气
-```
-{
-	"data": {
-		"ID": 1,			
-		"position": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"key": "timestamp + md5"
-}
-```
-
-1. 检测时间戳——误差超过60s
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 4001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-
-2. 检测self与url是否相符
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 4002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检测当前天气情况，如果连续三天下雨且没有通渠，则果树成长值-1；如果连续三天晴天且没有浇水，则果树成长值-1；如果连续两天下雪且没有支棚，则果树成长值-1；如果下冰雹且没有支棚，则果树成长值-1
-
-
-
-成功：
-```
-{
-	"data": {
-		"weather": ""，
-		"treeExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"status": "success",
-	"key": "timestamp + md5"
-}
-```
-
-
-
-## 获取果树成长值
-```
-{
-	"data": {
-		"ID": 1
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestamp + md5"
-}
-```
-
-1. 检测时间戳——误差超过60s
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 4001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-
-2. 检测self与url是否相符
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 4002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检测是否有sharer。有则备份，无则跳过
-
-成功：
-```
-{
-	"data": {
-		"treeExp": 777
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"status": "success",
-	"key": "timestamp + md5"
-}
-```
-
-
-## 获取果子成长值
-```
-{
-	"data": {
-		"ID": 1
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestamp + md5"
-}
-```
-
-1. 检测时间戳——误差超过60s
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 4001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-
-2. 检测self与url是否相符
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 4002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检测是否有sharer。有则备份，无则跳过
-
-成功：
-```
-{
-	"data": {
-		"fruitExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"status": "success", 
 	"key": "timestamp + md5"
 }
 ```
@@ -403,9 +194,7 @@
 ## 获取果树状态
 ```
 {
-	"data": {
-		"ID": "1"
-	},
+	"data": {},
 	"url": {
 		"self": "",
 		"next": "",
@@ -425,7 +214,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -437,7 +226,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -452,94 +241,19 @@
 	"data": {
 		"treeStatus": ""
 	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
-
-
-## 检测果树是否有草有虫
-```
-{
-	"data": {
-		"ID": "1",
-		"treeExp": ""，
-		"treeStatus": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestamp + md5"
-}
-```
-
-1. 检测时间戳——误差超过60s
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 4001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-
-2. 检测self与url是否相符
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 4002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检测是否有sharer。有则备份，无则跳过
-4. 检测是否有草有虫，没有则跳过，有则在每天特定时间减少果树成长值
-
-
-成功：
-```
-{
-	"data": {
-		"treeExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
-	"status": "success",
-	"key": "timestamp + md5"
-}
-```
-
 
 ## 放虫
 ```
 {
 	"data": {
-		"ID": 1,
 		"addBugs": ""
 	},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angel": "",
@@ -555,7 +269,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -567,7 +281,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -582,11 +296,6 @@
 {
 	"data": {
 		"treeExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
 	},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -598,13 +307,10 @@
 ```
 {
 	"data": {
-		"ID": 1,
 		"killBugs": ""
 	},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angel": "",
@@ -620,7 +326,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -632,7 +338,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -648,11 +354,6 @@
 	"data": {
 		"treeExp": ""
 	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
-	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -662,13 +363,10 @@
 ```
 {
 	"data": {
-		"ID": 1,
 		"weeding": ""
 	},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angel": "",
@@ -684,7 +382,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -696,7 +394,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -712,11 +410,6 @@
 	"data": {
 		"treeExp": ""，
 		"fruitExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
 	},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -728,13 +421,10 @@
 ```
 {
 	"data": {
-		"ID": "1",
 		"watering": ""
 	},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angel": "",
@@ -750,7 +440,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -762,14 +452,13 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-3. 检测是否有sharer。有则备份，无则跳过
-4. 检测过去三天内天气情况，如果都是晴天，浇水成功，果树成长值+1；如果下雨，果树成长值-1
+3. 检测是否有sharer。有则备份，无则跳过1
 
 
 
@@ -779,11 +468,6 @@
 	"data": {
 		"treeExp": ""，
 		"fruitExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
 	},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -795,13 +479,10 @@
 ```
 {
 	"data": {
-		"ID": "1",
 		"tent": ""
 	},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angel": "",
@@ -817,7 +498,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -829,14 +510,13 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
 3. 检测是否有sharer。有则备份，无则跳过
-4. 检测当前天气情况，如果下雪，支棚成功，果树成长值恢复正常；如果不下雪，果树成长值下降
 
 
 
@@ -846,11 +526,6 @@
 	"data": {
 		"treeExp": ""，
 		"fruitExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
 	},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -862,13 +537,10 @@
 ```
 {
 	"data": {
-		"ID": "1",
 		"channel": ""
 	},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
 		"angel": "",
@@ -884,7 +556,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 4001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -896,14 +568,13 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 4002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
 3. 检测是否有sharer。有则备份，无则跳过
-4. 检测当前天气情况，如果连续三天下雨，通渠成功，果树成长值恢复正常；如果不下雨，无变化
 
 
 
@@ -913,11 +584,6 @@
 	"data": {
 		"treeExp": ""，
 		"treeExp": ""
-	},
-	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
 	},
 	"status": "success",
 	"key": "timestamp + md5"
