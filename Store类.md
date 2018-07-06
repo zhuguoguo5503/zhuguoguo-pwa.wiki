@@ -2,12 +2,9 @@
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -23,7 +20,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -35,7 +32,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -47,18 +44,13 @@
 成功：
 ```
 {
-	"data": [{
-		""，
-		""，
-		""，
-		""，
-		""	
-		}],
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
+	"data": [
+		"XXX"，
+		"XXX"，
+		"XXX"，
+		"XXX"，
+		"XXX"	
+	],
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -73,8 +65,6 @@
 	},
 	"url": {
 		"self": "route",
-		"next": "route",
-		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -90,7 +80,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -102,7 +92,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -115,14 +105,9 @@
 ```
 {
 	"data": {
-		"小吃快餐"，
-		"甜点饮品"，
-		"火锅烧烤"	
-		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"XXX"，
+		"XXX"，
+		"XXX"	
 	},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -137,9 +122,7 @@
 		"position": "",
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -175,6 +158,8 @@
 ```
 
 3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检测是否含有position。如果有则返回附近的店铺，没有则返回全国。
 
 成功：
 
@@ -245,149 +230,14 @@
 }
 ```
 
-## 获取店铺信息（进入店铺）
-
-```
-{
-	"data": {
-		"storeID": 1,
-		"position": ""
-	},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 2001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 2002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-
-3. 检验是否有sharer。如果有则备份，没有则跳过
-
-成功：
-```
-{
-	"data": {
-		"store": {
-			"name": "",
-			"image": "",
-			"phone": "",
-			"address": "",
-			"position": "",
-			"opening": "08:00",
-			"closing": "17:00",
-			"sold": 10000,
-			"intro": "",
-			"grade": 5.0,
-			"sales": [
-				"",
-				"",
-				"",
-				""
-			],
-			"catalog": "",
-			"subCatalog": ""
-		},
-		"url": {
-			"self": "route",
-			"next": "route",
-			"pre": "route"
-		},
-		"status": "success",
-		"key": "timestamp + md5"
-	}
-}
-```
-
-### 联系店家客服
-
-```
-{
-	"data": {
-		"storeID": 1,
-		"userID": 1,
-		"position": ""
-			},
-	"url": {
-		"next": "route"
-	},
-	"key": "timestmap + md5"
-		}
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 2001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 2002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-成功
-```
-{
-	"data": {
-		},
-	"status": "success",
-	"key": "timestamp + md5"
-}
-```
-
-
-
 ## 获取店铺所有商品评论（进入店铺）
 ```
 {
 	"data": {
-		"storeID": 1
+		"id": 1
 	},
 	"url": {
 		"self": "route",
-		"next": "route",
-		"pre": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -403,7 +253,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 2001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -415,7 +265,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 2002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -427,47 +277,41 @@
 成功：
 ```
 {
-	"data": {
-	"evaluation": [
-			{
-			"name": "",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"grade": 5.0,
-			"evaluation": "xxx",
-			"reply": "xxx",
-			"catalog": ""
-			},
-			{
-			"name": "",
-			"image": "",
-			"time": "12:12",
-			"position": "",
-			"grade": 4.0,
-			"evaluation": "xxx",
-			"reply": "xxx",
-			"catalog": ""
-			},
-			{
-			"name": "",
-			"image": "",
-			"time": "13:13",
-			"position": "",
-			"grade": 3.0,
-			"evaluation": "xxx",
-			"reply": "xxx",
-			"catalog": ""
-			}
-		]},
+	"data": [{
+		"name": "",
+		"image": ["","",""...],
+		"time": "11:11",
+		"position": "",
+		"grade": 5.0,
+		"evaluation": "xxx",
+		"reply": "xxx",
+		"catalog": ""
+	},{
+		"name": "",
+		"image": ["","",""...],
+		"time": "12:12",
+		"position": "",
+		"grade": 4.0,
+		"evaluation": "xxx",
+		"reply": "xxx",
+		"catalog": ""
+	},{
+		"name": "",
+		"image": ["","",""...],
+		"time": "13:13",
+		"position": "",
+		"grade": 3.0,
+		"evaluation": "xxx",
+		"reply": "xxx",
+		"catalog": ""
+	}],
 	"url": {
 		"self": "route",
 		"next": "route",
 		"pre": "route"
-		},
+	},
 	"status": "success",
 	"key": "timestamp + md5"
-		}
 }
 ```
 
@@ -475,6 +319,7 @@
 ```
 {
 	"data": {
+
 		"goodsID": 1，
 	},
 	"url": {
