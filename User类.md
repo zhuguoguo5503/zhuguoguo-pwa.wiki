@@ -1,4 +1,4 @@
-### 注册(请求手机验证码)
+### 注册(请求短信验证码)
 ```
 {
 	"data": {
@@ -84,7 +84,24 @@
 	"key": "timestamp + md5"
 }
 ```
-
+### 注册(验证短信验证码)
+```
+{
+	"data": {
+		"phone": "",
+		"code": "",
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
 
 ### 密码登录
 
