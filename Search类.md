@@ -1,13 +1,9 @@
 ### 历史记录
 ```
 {
-	"data": {
-		"userID": 1
-		},
+	"data": {},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -22,7 +18,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 7001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -33,31 +29,27 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 7002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-3. 检测用户是否已经登录，没有登录则提示登录
-
-4. 检验是否有sharer。如果有则备份，没有则跳过
+3. 检验是否有sharer。如果有则备份，没有则跳过
 
 
 成功
 ```
 {
-	"data": {
-		"history": [
-			""，
-			""，
-			""，
-			""
-			]
-		},
+	"data": [
+		"XXX",
+		"XXX",
+		"XXX",
+		"XXX"
+	],
 	"status":"success",
 	"key": "timestamp + md5"
-	}
+}
 ```
 
 
@@ -66,11 +58,9 @@
 {
 	"data": {
 		"search": ""
-		},
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -85,7 +75,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 7001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -96,7 +86,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 7002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -110,14 +100,14 @@
 成功
 ```
 {
-	"data": {
-		"preview": [
-			"",
-			"",
-			"",
-			""
-			]
-		},
+	"data": [
+		{},
+		{},
+		{},
+		{},
+		{},
+		{}
+	],
 	"status":"success",
 	"key": "timestamp + md5"
 	}
