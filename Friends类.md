@@ -2,12 +2,9 @@
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -45,40 +42,37 @@
 
 ```
 {
-	"data": {
-		"article": [{
-			"ID": 1,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 2,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 3,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"		
-		}]
-
-	},
+	"data": [{
+		"ID": 1,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 2,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 3,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"		
+	}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -88,13 +82,9 @@
 
 ```
 {
-	"data": {
-		"userID": 1
-		},
+	"data": {},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -127,51 +117,39 @@
 }
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
-4. 检测是否已经登录，没有登录则弹出提示登录界面，已经登录则跳过
-
 
 成功
 
 ```
 {
-	"data": {
-		"author": [{
-			"ID": 1,
-			"image": "",
-			"intro": "",
-			"articleNum": ""
-		}, {
-			"ID": 2,
-			"image": "",
-			"intro": "",
-			"articleNum": ""
-		}, {
-			"ID": 3,
-			"image": "",
-			"intro": "",
-			"articleNum": ""
-		}]
-
-	},
+	"data": [{
+		"ID": 1,
+		"image": "",
+		"intro": "",
+		"articleNum": ""
+	}, {
+		"ID": 2,
+		"image": "",
+		"intro": "",
+		"articleNum": ""
+	}, {
+		"ID": 3,
+		"image": "",
+		"intro": "",
+		"articleNum": ""
+	}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
 
-
-
-
 ## 获取关注作者文章列表
 
 ```
 {
-	"data": {
-		"authorID": 1
-		},
+	"data": {},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -205,45 +183,41 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-
 成功
 
 ```
 {
-	"data": {
-		"article": [{
-			"ID": 1,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 2,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 3,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"		
-		}]
-
-	},
+	"data": [{
+		"ID": 1,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 2,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 3,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"		
+	}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -253,12 +227,9 @@
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -296,40 +267,37 @@
 
 ```
 {
-	"data": {
-		"article": [{
-			"ID": 1,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 2,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 3,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"		
-		}]
-
-	},
+	"data": [{
+		"ID": 1,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 2,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 3,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"		
+	}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -343,11 +311,9 @@
 {
 	"data": {
 		"position": ""
-		},
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -385,40 +351,37 @@
 
 ```
 {
-	"data": {
-		"article": [{
-			"ID": 1,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 2,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 3,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"		
-		}]
-
-	},
+	"data": [{
+		"ID": 1,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 2,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 3,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"		
+	}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -431,12 +394,10 @@
 ```
 {
 	"data": {
-		"articleID": 1
-		},
+		"id": 1
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -475,18 +436,16 @@
 ```
 {
 	"data": {
-		"article": {
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"content": "",
-			"evaluation": "",
-			"time": "未加密的时间戳"
-			}
-		},
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"content": "",
+		"evaluation": "",
+		"time": "未加密的时间戳"
+	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -498,12 +457,10 @@
 ```
 {
 	"data": {
-		"articleID": 1
-		},
+		"id": 1
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -541,8 +498,7 @@
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -555,12 +511,10 @@
 ```
 {
 	"data": {
-		"authorID": 1
-		},
+		"id": 1
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -598,57 +552,51 @@
 
 ```
 {
-	"data": {
-		"article": [{
-			"ID": 1,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 2,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 3,
-			"title": "xxx",
-			"image": "",
-			"author": "xxx",
-			"forwarder": "",
-			"forwardNum": 100,
-			"praise": 100,
-			"intro": "",
-			"time": "未加密的时间戳"		
-		}],
+	"data": [{
+		"ID": 1,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 2,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 3,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwarder": "",
+		"forwardNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"		
+	}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
-
-
 
 ## 转发
 
 ```
 {
 	"data": {
-		"articleID": 1,
-		"feeling": ""
-		},
+		"id": 1
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -686,21 +634,19 @@
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
-
 
 ## 获取文章所有评论
 
 ```
 {
 	"data": {
-		"articleID": 1
-		},
+		"id": 1
+	},
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -742,35 +688,31 @@
 
 ```
 {
-	"data": {
-		"evaluation": [{
-			"userID": 1,			
-			"userName": "",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"evaluation": "xxx",
-			"reply": "xxx"
-			},
-			{
-			"userID": 1,
-			"userName": "",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"evaluation": "xxx",
-			"reply": "xxx"
-			},
-			{
-			"userID": 1,
-			"userName": "",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"evaluation": "xxx",
-			"reply": "xxx"
-			}]
-		},
+	"data": [{
+		"userID": 1,			
+		"userName": "",
+		"image": "",
+		"time": "11:11",
+		"position": "",
+		"evaluation": "xxx",
+		"reply": "xxx"
+	}, {
+		"userID": 1,
+		"userName": "",
+		"image": "",
+		"time": "11:11",
+		"position": "",
+		"evaluation": "xxx",
+		"reply": "xxx"
+	}, {
+		"userID": 1,
+		"userName": "",
+		"image": "",
+		"time": "11:11",
+		"position": "",
+		"evaluation": "xxx",
+		"reply": "xxx"
+	}],
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -786,11 +728,9 @@
 		"title": "",
 		"content": ""，
 		"image": ""
-		},
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -823,7 +763,6 @@
 }
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
-
 
 4. 检测标题是否为空——标题为空
 ```
@@ -858,12 +797,12 @@
 	"key": "timestamp + md5"
 }
 ```
+
 成功
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -877,11 +816,9 @@
 		"articleID": 1,
 		"evaluation": "",
 		"image": ""
-		},
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -942,14 +879,11 @@
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
-
-
 
 ## 回复评论
 
@@ -959,11 +893,9 @@
 		"evaluationID": 1,
 		"reply": "",
 		"image": ""
-		},
+	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -997,7 +929,6 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-
 4. 检测内容是否为空——内容为空
 ```
 {
@@ -1024,8 +955,7 @@
 
 ```
 {
-	"data": {
-		},
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
