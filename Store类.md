@@ -319,8 +319,8 @@
 ```
 {
 	"data": {
-
-		"goodsID": 1，
+		"storeID": 1，
+		"goodsID": 1
 	},
 	"url": {
 		"self": "route",
@@ -365,33 +365,34 @@
 成功：
 ```
 {
-	"data": {
-	"evaluation": [
-			{"name": "111",
-			"image": "",
-			"time": "11:11",
-			"position": "",
-			"grade": "5.0",
-			"evaluation": "xxx",
-			"reply": "xxx",
-			"catalog": ""},
-			{"name": "222",
-			"image": "",
-			"time": "12:12",
-			"position": "",
-			"grade": "4.0",
-			"evaluation": "xxx",
-			"reply": "xxx",
-			"catalog": ""},
-			{"name": "333",
-			"image": "",
-			"time": "13:13",
-			"position": "",
-			"grade": "3.0",
-			"evaluation": "xxx",
-			"reply": "xxx",
-			"catalog": ""}
-		],
+	"data": [{
+		"name": "",
+		"image": ["","",""...],
+		"time": "11:11",
+		"position": "",
+		"grade": 5.0,
+		"evaluation": "xxx",
+		"reply": "xxx",
+		"catalog": ""
+	},{
+		"name": "",
+		"image": ["","",""...],
+		"time": "12:12",
+		"position": "",
+		"grade": 4.0,
+		"evaluation": "xxx",
+		"reply": "xxx",
+		"catalog": ""
+	},{
+		"name": "",
+		"image": ["","",""...],
+		"time": "13:13",
+		"position": "",
+		"grade": 3.0,
+		"evaluation": "xxx",
+		"reply": "xxx",
+		"catalog": ""
+	}],
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -399,7 +400,7 @@
 		},
 	"status": "success",
 	"key": "timestamp + md5"
-		}
+		
 }
 ```
 
