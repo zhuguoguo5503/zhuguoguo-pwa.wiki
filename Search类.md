@@ -22,7 +22,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0701
+		"msgCode": 7001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -33,7 +33,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0702
+		"msgCode": 7002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -85,7 +85,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0701
+		"msgCode": 7001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -96,7 +96,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0702
+		"msgCode": 7002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
