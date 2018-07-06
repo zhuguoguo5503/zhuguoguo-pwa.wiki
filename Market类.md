@@ -25,7 +25,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0601
+		"msgCode": 6001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -37,7 +37,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0602
+		"msgCode": 6002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -116,7 +116,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0601
+		"msgCode": 6001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -128,7 +128,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0602
+		"msgCode": 6002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -201,7 +201,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0601
+		"msgCode": 6001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -213,7 +213,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0602
+		"msgCode": 6002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -273,7 +273,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0601
+		"msgCode": 6001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -285,7 +285,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0602
+		"msgCode": 6002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -339,7 +339,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0601
+		"msgCode": 6001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -351,7 +351,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0602
+		"msgCode": 6002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
