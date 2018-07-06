@@ -23,7 +23,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -35,7 +35,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -105,7 +105,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -117,7 +117,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -173,7 +173,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -185,7 +185,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -236,7 +236,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -248,7 +248,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -281,7 +281,7 @@
 ```
 {
 	"data": {
-		"ID": "1"
+		"ID": 1
 	},
 	"url": {
 		"self": "",
@@ -302,7 +302,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -314,7 +314,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -343,7 +343,7 @@
 ```
 {
 	"data": {
-		"ID": "1"
+		"ID": 1
 	},
 	"url": {
 		"self": "",
@@ -364,7 +364,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -376,7 +376,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -425,7 +425,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -437,7 +437,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -490,7 +490,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -502,7 +502,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -555,7 +555,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -567,7 +567,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -598,7 +598,7 @@
 ```
 {
 	"data": {
-		"ID": "1",
+		"ID": 1,
 		"killBugs": ""
 	},
 	"url": {
@@ -620,7 +620,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -632,7 +632,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -662,7 +662,7 @@
 ```
 {
 	"data": {
-		"ID": "1",
+		"ID": 1,
 		"weeding": ""
 	},
 	"url": {
@@ -684,7 +684,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -696,7 +696,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -750,7 +750,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -762,7 +762,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -817,7 +817,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -829,7 +829,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -884,7 +884,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0401
+		"msgCode": 4001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -896,7 +896,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0402
+		"msgCode": 4002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
