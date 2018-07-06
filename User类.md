@@ -394,13 +394,10 @@
 {
 	"data": {
 		"phone": "",
-		"code": "",
-		"authCode": ""
+		"code": ""
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -415,7 +412,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0101
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -426,7 +423,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0102
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -439,7 +436,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 0111
+		"msgCode": 1101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -451,7 +448,7 @@
 {
 	"data": {
 		"msg": "手机号未注册!",
-		"msgCode": 0114
+		"msgCode": 1104
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -538,7 +535,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0101
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -549,7 +546,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0102
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -560,7 +557,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 0111
+		"msgCode": 1101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -571,14 +568,12 @@
 {
 	"data": {
 		"msg": "手机号格式错误!",
-		"msgCode": 0112
+		"msgCode": 1102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-5. 向用户手机号码以短信形式发送短信验证码
-
 
 成功
 ```
@@ -683,7 +678,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0101
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
