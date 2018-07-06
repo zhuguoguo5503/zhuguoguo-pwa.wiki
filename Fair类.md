@@ -3,11 +3,10 @@
 {
 	"data": {},
 	"url": {
-		"self": "",
-		"next": "",
-		"pre": ""
+		"self": ""
 	},
 	"sharer": {
+		"angle": "",
 		"first": "",
 		"second": ""
 	},
