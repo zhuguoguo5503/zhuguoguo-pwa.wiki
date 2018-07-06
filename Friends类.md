@@ -22,7 +22,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -33,7 +33,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -110,7 +110,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -121,7 +121,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -197,7 +197,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -208,7 +208,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -286,7 +286,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -297,7 +297,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -375,7 +375,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -386,7 +386,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -443,7 +443,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -454,7 +454,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -500,7 +500,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -511,7 +511,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -588,7 +588,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -599,7 +599,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -644,7 +644,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -655,7 +655,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -730,7 +730,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -741,7 +741,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -755,7 +755,7 @@
 {
 	"data": {
 		"msg": "标题不能为空",
-		"msgCode": 0361
+		"msgCode": 3601
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -766,7 +766,7 @@
 {
 	"data": {
 		"msg": "内容不能为空",
-		"msgCode": 0362
+		"msgCode": 3602
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -777,7 +777,7 @@
 {
 	"data": {
 		"msg": "文章内容有违禁成分",
-		"msgCode": 0363
+		"msgCode": 3603
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -821,7 +821,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -832,7 +832,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -846,7 +846,7 @@
 {
 	"data": {
 		"msg": "内容不能为空",
-		"msgCode": 0362
+		"msgCode": 3602
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -857,7 +857,7 @@
 {
 	"data": {
 		"msg": "文章内容有违禁成分",
-		"msgCode": 0363
+		"msgCode": 3603
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -903,7 +903,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0301
+		"msgCode": 3001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -914,7 +914,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0302
+		"msgCode": 3002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -928,7 +928,7 @@
 {
 	"data": {
 		"msg": "内容不能为空",
-		"msgCode": 0362
+		"msgCode": 3602
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -939,7 +939,7 @@
 {
 	"data": {
 		"msg": "文章内容有违禁成分",
-		"msgCode": 0363
+		"msgCode": 3603
 	},
 	"status": "error",
 	"key": "timestamp + md5"
