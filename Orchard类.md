@@ -533,8 +533,8 @@
 ```
 {
 	"data": {
-		"ID": "1",
-		"addBugs": "",
+		"ID": 1,
+		"addBugs": ""
 	},
 	"url": {
 		"self": "",
