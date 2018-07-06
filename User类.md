@@ -166,10 +166,91 @@
 ```
 {
 	"data": {
-		"id": 1,
-		"phone": 1234567890,
-		"token": ""
+		"data": {
+		"id":"",
+		"phone":"",
+		"nickName":"",
+		"image":"",
+		"token":""
+		},
 	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+### 设置密码
+```
+{
+	"data": {
+		"id": 1,
+		"password": "",
+		"passwordConfirm": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestamp + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验password是否为空——为空
+```
+{
+	"data": {
+		"msg": "密码不能为空",
+		"msgCode": 1201
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检验password是否符合要求——不符合
+```
+{
+	"data": {
+		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
+		"msgCode": 1202
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检验password和passwordConfirm是否相同——不相同
+```
+{
+	"data": {
+		"msg": "两次输入的密码不一致",
+		"msgCode": 1203
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功: 
+```
+{
+	"data": {},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -2575,7 +2656,7 @@
 ```
 {
 	"data": {
-		"Q & A": [],
+		"Q&A": [],
 		"phone": ""
 	},
 	"status": "success",
