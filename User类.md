@@ -516,7 +516,7 @@
 ```
 
 
-### 忘记密码
+### 忘记密码（发送短信验证码）
 ```
 {
 	"data": {
@@ -590,12 +590,13 @@
 ```
 {
 	"data": {
+		"phone": "",
+		"code": ""
+		}，
+	"url": {
 		"self": "route",
 		"next": "route",
 		"pre": "route"
-		},
-	"url": {
-		"self": "route"
 	},
 	"key": "timestmap + md5"
 }
@@ -652,7 +653,11 @@
 	"data": {
 		"id": "",
 		"token": "",
-		"phone": ""
+		"balance": "10000¥",
+		"friendsNum": 50,
+		"phone": "",
+		"nickName": "",
+		"image": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
