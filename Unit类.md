@@ -51,4 +51,51 @@
 	}
 }
 ```
+## 获取天气
+```
+{
+	"data": {			
+		"position": ""
+	},
+	"url": {
+		"self": ""
+	},
+	"key": "timestamp + md5"
+}
+```
 
+1. 检测时间戳——误差超过60s
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 检测self与url是否相符
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功：
+```
+{
+	"data": {
+		"weather": "",
+		"temp": ""
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
