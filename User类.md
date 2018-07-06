@@ -21,7 +21,8 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 1001
+		"msgCode": 1001,
+		"code": "v-code"
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -32,7 +33,8 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 1002
+		"msgCode": 1002,
+		"code": "v-code"
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -45,7 +47,8 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 1101
+		"msgCode": 1101,
+		"code": "v-code"
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -56,7 +59,8 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 1102
+		"msgCode": 1102,
+		"code": "v-code"
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -67,13 +71,24 @@
 {
 	"data": {
 		"msg": "手机号已被注册!",
-		"msgCode": 1103
+		"msgCode": 1103,
+		"code": "v-code"
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-
+7. 检测手机是否含有人机验证码，没有则跳过，有则判断是否一致——不一定
+```
+{
+	"data": {
+		"msg": "验证码错误!",
+		"msgCode": 1003
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
 成功
 ```
 {
@@ -102,7 +117,63 @@
 	"key": "timestmap + md5"
 }
 ```
-
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验手机号和短信验证码是否匹配:
+1)为空
+```
+{
+	"data": {
+		"msg": "短信验证码为空",
+		"msgCode": 1301
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+2)不匹配
+```
+{
+	"data": {
+		"msg": "短信验证码错误",
+		"msgCode": 1302
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功:
+```
+{
+	"data": {
+		"id": 1,
+		"phone": 1234567890,
+		"token": ""
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
 ### 密码登录
 
 ```
