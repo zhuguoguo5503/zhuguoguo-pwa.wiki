@@ -181,7 +181,7 @@
 ```
 {
 	"data": [{
-		"ID": "",
+		"ID": 1,
 		"name": "",
 		"image": "",
 		"address": "",
@@ -199,7 +199,7 @@
 		"catalog": "",
 		"subCatalog": ""
 	}, {
-		"ID": "",
+		"ID": 1,
 		"name": "",
 		"image": "",
 		"address": "",
@@ -217,7 +217,7 @@
 		"catalog": "",
 		"subCatalog": ""
 	}, {
-		"ID": "",
+		"ID": 1,
 		"name": "",
 		"image": "",
 		"address": "",
@@ -333,7 +333,8 @@
 ```
 {
 	"data": {
-		"id": 1,
+		"storeID": 1,
+		"userID": 1,
 		"position": ""
 			},
 	"url": {
@@ -474,7 +475,7 @@
 ```
 {
 	"data": {
-		"goodsID": "1"，
+		"goodsID": 1，
 	},
 	"url": {
 		"self": "route",
@@ -629,7 +630,7 @@
 ```
 {
 	"data": {
-		"storeID": "1"，
+		"storeID": 1，
 		"position": "",
 		"catalogLevelOne": ""
 	},
@@ -893,7 +894,7 @@
 ```
 {
 	"data": {
-		"userID": "1"
+		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -967,7 +968,7 @@
 ```
 {
 	"data": {
-		"goodsID": "1"
+		"goodsID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1014,13 +1015,14 @@
 {
 	"data":{
 	"goods":{
-		"name": "1",
+		"name": "",
 		"image": "",
-		"sold": "10000",
+		"sold": 10000,
 		"price": "100¥",
+		"express": "10¥",
+		"sales":"",
 		"sum": "5000",
 		"intro": "xxx",
-		"sales":"",
 		"catalog": "",
 		"subCatalog": ""
 		},
@@ -1101,7 +1103,19 @@
 ```
 {
 	"data": {
-		"goodsID":""
+		"userID": 1,
+		"goods"：{
+			"ID": 1，
+			"name": "",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": """
 		},
 	"url": {
 		"self": "route",
@@ -1142,6 +1156,7 @@
 ```
 
 3. 检验是否有sharer。如果有则备份，没有则跳过
+4. 检验登录状态，没有登录弹出登录页面
 
 成功：
 ```
@@ -1163,9 +1178,8 @@
 {
 	"data": {
 		"goods":{
-			"ID": "1"，
-			"name": "1",
-			"QRCode": "",
+			"ID": 1，
+			"name": "",
 			"image": "",
 			"sold": "10000",
 			"price": "100¥",
@@ -1214,13 +1228,16 @@
 	"key": "timestamp + md5"
 }
 ```
-
-3. 检验是否有sharer。如果有则备份，没有则跳过
+3. 检验登录状态，已经登录跳转生成订单，没有登录则弹出登录页面
+4. 检验是否有sharer。如果有则备份，没有则跳过
+5. 生成二维码链接，并向手机请求打开用户想要分享的软件（微信、微博）
 
 成功：
 ```
 {
 	"data": {
+		"image": "",
+		"QRCode": ""
 		},
 	"url": {
 		"self": "route",
@@ -1237,13 +1254,12 @@
 {
 	"data": {
 		"goods":{
-			"ID": "1"
+			"ID": 1,
 			"name": "1",
 			"image": "",
-			"sold": "10000",
+			"sold": 10000,
 			"price": "100¥",
 			"express": "10¥",
-			"sum": "5000",
 			"intro": "xxx",
 			"sales":"",
 			"catalog": "",
@@ -1289,6 +1305,7 @@
 ```
 
 3. 检验是否有sharer。如果有则备份，没有则跳过
+4. 检验登录状态，没有登录弹出登录页面
 
 成功：
 ```
@@ -1309,19 +1326,7 @@
 ```
 {
 	"data": {
-		"goods":{
-			"ID": 1，
-			"name": "1",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"totalPrice": "",
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			}
+		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1362,6 +1367,7 @@
 ```
 
 3. 检验是否有sharer。如果有则备份，没有则跳过
+4. 检验登录状态，已经登录跳转生成订单，没有登录则弹出登录页面
 
 成功：
 ```
@@ -1385,16 +1391,45 @@
 {
 	"data": {
 		"goods":[{
-			"ID":"1"
+			"ID": 1,
+			"name": "",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 			},
 			{
-			"ID":"2"
+			"ID": 2,
+			"name": "",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
 			},
 			{
-			"ID":"3"
-			}],
-		"position":""
-		}
+			"ID": 3,
+			"name": "",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales":"",
+			"totalPrice": "1000",
+			"intro": "xxx",
+			"catalog": "",
+			"subCatalog": ""
+			}]
+		},
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -1439,6 +1474,7 @@
 ```
 {
 	"data": {
+		"order": ""
 		},
 	"url": {
 		"self": "route",
@@ -1454,45 +1490,9 @@
 ```
 {
 	"data": {
-		"goods":[{
-			"ID":"1"
-			"name": "1",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"intro": "xxx",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"ID":"2",
-			"name": "2",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"intro": "xxx",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"ID":"3",
-			"name": "3",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"intro": "xxx",
-			"catalog": "",
-			"subCatalog": ""
-			}],
+		"userID": 1,
+		"order": ""
+		},
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -1536,6 +1536,7 @@
 ```
 {
 	"data": {
+		"msg": "付款成功"
 		},
 	"status": "success",
 	"key": "timestamp + md5"
