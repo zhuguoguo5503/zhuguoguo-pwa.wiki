@@ -903,7 +903,11 @@
 	"data": {
 		"id": "",
 		"token": "",
-		"phone": ""
+		"balance": "10000¥",
+		"friendsNum": 50,
+		"phone": "",
+		"nickName": "",
+		"image": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -915,6 +919,7 @@
 ```
 {
 	"data": {
+		"phone":"",
 		"authCode":""
 		},
 	"url": {
@@ -974,9 +979,6 @@
 ```
 {
 	"data": {
-		"id": "",
-		"token": "",
-		"phone": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -1082,7 +1084,11 @@
 	"data": {
 		"id": "",
 		"token": "",
-		"phone": ""
+		"balance": "10000¥",
+		"friendsNum": 50,
+		"phone": "",
+		"nickName": "",
+		"image": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
