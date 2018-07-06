@@ -1,12 +1,9 @@
-### 注册
+### 注册(请求手机验证码)
 ```
 {
 	"data": {
 		"phone": "",
-		"password": "",
-		"passwordConfirm": "",
 		"code": "",
-		"authCode": ""
 	},
 	"url": {
 		"self": "route"
@@ -24,7 +21,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 0101
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -35,7 +32,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 0102
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -43,14 +40,12 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-
-
 4.检测手机号是否为空——手机号为空
 ```
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 0111
+		"msgCode": 1101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -61,7 +56,7 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 0112
+		"msgCode": 1102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -72,91 +67,22 @@
 {
 	"data": {
 		"msg": "手机号已被注册!",
-		"msgCode": 0113
+		"msgCode": 1103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
 
-7. 检测密码是否为空——密码为空
-```
-{
-	"data": {
-		"msg": "密码不能为空",
-		"msgCode": 0121
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-8. 检测密码是否符合要求——密码不符合要求
-```
-{
-	"data": {
-		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 0122
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-9. 确认密码——两次输入的密码不一致
-```
-{
-	"data": {
-		"msg": "两次输入的密码不一致",
-		"msgCode": 0123
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-10. 检测验证码是否为空——不为空，验证码错误
-```
-{
-	"data": {
-		"msg": "验证码错误",
-		"msgCode": 0103
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-
-11. 检测手机短信验证码是否为空——短信验证码为空
-```
-{
-	"data": {
-		"msg": "短信验证码为空",
-		"msgCode": 0131
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-12. 检测手机短信验证码是否正确——不正确，短信验证码错误
-```
-{
-	"data": {
-		"msg": "短信验证码错误",
-		"msgCode": 0132
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
 成功
 ```
 {
 	"data": {
-		"id": "",
-		"token": "",
-		"phone": ""
+		"code": 123456
 		},
 	"status":"success",
 	"key": "timestamp + md5"
-	}
+}
 ```
 
 
