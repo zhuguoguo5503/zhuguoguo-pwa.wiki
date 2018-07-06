@@ -3,13 +3,10 @@
 ```
 {
 	"data": {
-		"position": "",
-		"coordinates": ""
+		"position": ""
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -87,20 +84,15 @@
 }
 ```
 
-
-
 ## 获取商家店铺
 
 ```
 {
 	"data": {
-		"position": "",
-		"coordinates": ""
+		"position": ""
 	},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -163,11 +155,6 @@
 		"coordinates": "",	
 		"advertising": ""
 	}],
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -179,8 +166,7 @@
 ```
 {
 	"data": {
-		"fruitererID": 1,
-		"coordinates": ""
+		"id": 1
 	},
 	"url": {
 		"self": "route",
