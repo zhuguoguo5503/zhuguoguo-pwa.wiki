@@ -3,7 +3,7 @@
 {
 	"data": {
 		"phone": "",
-		"code": "",
+		"code": ""
 	},
 	"url": {
 		"self": "route"
