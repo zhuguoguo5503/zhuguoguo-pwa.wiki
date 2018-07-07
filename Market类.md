@@ -137,21 +137,21 @@
 		"ID": 1,
 		"name": "",
 		"image": "",
-		"intro": "",
+		"description": "",
 		"coordinates": "",	
 		"advertising": ""
 	}, {
 		"ID": 1,
 		"name": "",
 		"image": "",
-		"intro": "",
+		"description": "",
 		"coordinates": "",	
 		"advertising": ""
 	}, {
 		"ID": 1,
 		"name": "",
 		"image": "",
-		"intro": "",
+		"description": "",
 		"coordinates": "",	
 		"advertising": ""
 	}],
