@@ -518,7 +518,7 @@
 ```
 {
 	"data": {
-		"phone":""	
+		"phone": ""	
 		},
 	"url": {
 		"self": "route",
@@ -2119,7 +2119,7 @@
 }
 ```
 
-### 退换售后
+### 获得所有退换售后状态中的商品列表
 ```
 {
 	"data": {
@@ -2167,56 +2167,15 @@
 //8个一页
 {
 	"data": {
-		"goods": [{
-			"ID": 1,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待退换",
-			"time": "未加密的时间戳"，
-			"reason": ""
-		}, {
-			"ID": 2,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待退换",
-			"time": "未加密的时间戳"，
-			"reason": ""
-		}, {
-			"ID": 3,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待退换",
-			"time": "未加密的时间戳"，
-			"reason": ""
-		}]
-	},
+		"orders": [
+			""，
+			""，
+			""，
+			""
+		]
+		"reason": ""
+		},
+
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -2226,10 +2185,11 @@
 
 
 
-### 所有订单
+### 获得所有订单
 ```
 {
 	"data": {
+		"id": 1
 		},
 	"url": {
 		"self": "route",
@@ -2273,58 +2233,13 @@
 ```
 {
 	"data": {
-		"goods":[{
-			"ID": 1,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"logistics": "",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待付款;待收货;待评价;待退换",
-			"time": "未加密的时间戳"
-			},
-			{
-			"ID": 2,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"logistics": "",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待付款;待收货;待评价;待退换",
-			"time": "未加密的时间戳"
-			},
-			{
-			"ID": 3,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"logistics": "",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待付款;待收货;待评价;待退换",
-			"time": "未加密的时间戳"
-			}
-		]},	
+		"orders":[
+			""，
+			""，
+			""，
+			""	
+			]
+		},	
 	"status": "success",
 	"key": "timestamp + md5"
 }
