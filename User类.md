@@ -1073,7 +1073,7 @@
 
 
 
-### 进入收藏夹
+### 获取收藏的商品信息（收藏夹）
 
 ```
 {
@@ -1213,7 +1213,7 @@
 			"price": "100¥",
 			"express": "10¥",
 			"sum": "5000",
-			"intro": "xxx",
+			"description": "xxx",
 			"sales":"",
 			"catalog": "",
 			"subCatalog": ""
