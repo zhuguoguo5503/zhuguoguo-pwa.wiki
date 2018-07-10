@@ -162,6 +162,8 @@
 	"key": "timestamp + md5"
 }
 ```
+4. 检测手机号，判断归属地
+
 成功:
 ```
 {
@@ -171,7 +173,8 @@
 		"phone":"",
 		"nickName":"",
 		"image":"",
-		"token":""
+		"token":""，
+		"position":""
 		},
 	},
 	"status": "success",
