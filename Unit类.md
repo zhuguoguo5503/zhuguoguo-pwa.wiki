@@ -99,3 +99,71 @@
 	"key": "timestamp + md5"
 }
 ```
+
+
+## 请求发送短信验证码
+```
+{
+	"data": {
+		"phone":""	
+		},
+	"url": {
+		"self": "route",
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3.检测手机号是否为空——手机号为空
+```
+{
+	"data": {
+		"msg": "手机号不能为空!",
+		"msgCode": 1101
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检测手机号格式——手机号格式错误
+```
+{
+	"data": {
+		"msg": "手机号格式错误!",
+		"msgCode": 1102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
