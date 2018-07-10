@@ -162,7 +162,7 @@
 	"key": "timestamp + md5"
 }
 ```
-4. 检测手机号，判断归属地
+4. 检测手机号，判断归属地，分库储存
 
 成功:
 ```
@@ -174,7 +174,7 @@
 		"nickName":"",
 		"image":"",
 		"token":""，
-		"position":""
+		"homeLocation":""
 		},
 	},
 	"status": "success",
@@ -382,7 +382,8 @@
 		"friendsNum": 50,
 		"phone": "",
 		"nickName": "",
-		"image": ""
+		"image": "",
+		"homeLocation": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -509,7 +510,8 @@
 		"friendsNum": 50,
 		"phone":"",
 		"nickName":"",
-		"image":""
+		"image":"",
+		"homeLocation": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -654,7 +656,8 @@
 		"friendsNum": 50,
 		"phone": "",
 		"nickName": "",
-		"image": ""
+		"image": "",
+		"homeLocation": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -1066,7 +1069,8 @@
 		"friendsNum": 50,
 		"phone": "",
 		"nickName": "",
-		"image": ""
+		"image": "",
+		"homeLocation": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -1081,6 +1085,7 @@
 ```
 {
 	"data": {
+		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1165,6 +1170,7 @@
 ```
 {
 	"data": {
+		"userID": 1,		
 		"goodsID": 1
 		},
 	"url": {
@@ -1215,77 +1221,13 @@
 ```
 
 
-### 查看收藏的商品（获取商品信息）
-```
-{
-	"data": {
-		"goodsID": 1
-		},
-	"url": {
-		"self": "route",
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 1001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 1002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检验是否有sharer。如果有则备份，没有则跳过
 
-
-成功
-
-```
-{
-	"data": {
-		"goods":{
-			"ID": 1，
-			"name": "",
-			"image": "",
-			"position": "",
-			"sold": "10000",
-			"price": "100¥",
-			"express": "10¥",
-			"sum": "5000",
-			"description": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			}
-		},
-	"status":"success",
-	"key": "timestamp + md5"
-	}
-```
 
 ### 我的足迹
 ```
 {
 	"data": {
+		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1357,77 +1299,14 @@
 	}
 ```
 
-### 查看浏览过的商品
-```
-{
-	"data": {
-		"goodsID":1
-		},
-	"url": {
-		"self": "route",
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-		},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 1001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 1002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检验是否有sharer。如果有则备份，没有则跳过
 
-成功
-
-```
-{
-	"data": {
-		"goods":{
-			"ID": 1，
-			"name": "",
-			"image": "",
-			"position": "",
-			"sold": 10000,
-			"price": "100¥",
-			"express": "10¥",
-			"sum": 5000,
-			"intro": "xxx",
-			"sales":"",
-			"catalog": "",
-			"subCatalog": ""
-			}
-		},
-	"status":"success",
-	"key": "timestamp + md5"
-	}
-```
 
 
 ### 绑定身份证
 ```
 {
 	"data": {
+		"userID":1,
 		"IDName":""，
 		"IDNumber":""
 		},
@@ -1523,6 +1402,7 @@
 ```
 {
 	"data": {
+		"userID": 1,
 		"address": ""
 		},
 	"url": {
@@ -1569,6 +1449,7 @@
 ```
 {
 	"data": {
+		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1613,49 +1494,9 @@
 //8个一页
 {
 	"data": {
-		"goods": [{
-			"ID": 1,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
-			"express": "10¥",
-			"sales":"",
-			"priceSum": 1234，
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待付款"
-		}, {
-			"ID": 2
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待付款"
-		}, {
-			"ID": 3,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "10",
-			"price": "100",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待付款"
-		}]
+		"goods": [
+			"",
+]
 
 	},
 	"status": "success",
