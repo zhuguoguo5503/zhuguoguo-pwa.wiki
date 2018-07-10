@@ -42,7 +42,7 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-4.检测手机号是否为空——手机号为空
+4. 检测手机号是否为空——手机号为空
 ```
 {
 	"data": {
@@ -93,7 +93,6 @@
 ```
 {
 	"data": {
-		"code": 123456
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -175,7 +174,7 @@
 		"image":"",
 		"token":""，
 		"homeLocation":""
-		},
+		}
 	},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -1085,7 +1084,6 @@
 ```
 {
 	"data": {
-		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1169,8 +1167,7 @@
 
 ```
 {
-	"data": {
-		"userID": 1,		
+	"data": {		
 		"goodsID": 1
 		},
 	"url": {
@@ -1227,7 +1224,6 @@
 ```
 {
 	"data": {
-		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1306,7 +1302,6 @@
 ```
 {
 	"data": {
-		"userID":1,
 		"IDName":""，
 		"IDNumber":""
 		},
@@ -1402,7 +1397,6 @@
 ```
 {
 	"data": {
-		"userID": 1,
 		"address": ""
 		},
 	"url": {
@@ -1449,7 +1443,6 @@
 ```
 {
 	"data": {
-		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1514,7 +1507,6 @@
 ```
 {
 	"data": {
-		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1577,7 +1569,6 @@
 ```
 {
 	"data": {
-		"userID": ""
 		},
 	"url": {
 		"self": "route",
@@ -1640,9 +1631,8 @@
 ```
 {
 	"data": {
-		"userID":1,
 		"order":1
-			},
+		},
 	"url": {
 		"self": "route"
 	},
@@ -1679,11 +1669,12 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-成功
+成功(更新订单状态为已收货，待评价）
 
 ```
 {
 	"data": {
+		"order": 1		
 		},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -1734,11 +1725,12 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-成功
+成功（更新订单状态为退换中）
 
 ```
 {
 	"data": {
+		"order": 1		
 		},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -1753,7 +1745,6 @@
 ```
 {
 	"data": {
-		"userID": 1
 		},
 	"url": {
 		"self": "route",
@@ -1810,19 +1801,17 @@
 ```
 
 
-### 发表评价
+### 评价商品
 ```
 {
 	"data": {
-		"order": 1，
+		"order": 1,
 		"goodsID": 1,
 		"grade": 5.0,
 		"evaluation": ""
 		},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1856,11 +1845,12 @@
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
 
-成功
+成功（更新订单状态为已评价）
 
 ```
 {
 	"data": {
+		"order": 1
 		},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -1920,10 +1910,8 @@
 			""，
 			""，
 			""
-		]
-		"reason": ""
+			]
 		},
-
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -1937,7 +1925,6 @@
 ```
 {
 	"data": {
-		"id": 1
 		},
 	"url": {
 		"self": "route",
@@ -2040,3 +2027,6 @@
 	"key": "timestamp + md5"
 }
 ```
+
+
+### 未写：请求商家客服；申请仲裁
