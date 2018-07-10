@@ -1157,6 +1157,61 @@
 	}
 ```
 
+### 取消收藏（收藏夹）
+
+```
+{
+	"data": {
+		"goodsID": 1
+		},
+	"url": {
+		"self": "route",
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+成功
+
+```
+
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
 ### 查看收藏的商品（获取商品信息）
 ```
 {
@@ -1507,7 +1562,7 @@
 	"key": "timestamp + md5"
 	}
 ```
-### 待付款
+### 获取待付款的所有商品信息
 ```
 {
 	"data": {
@@ -1565,7 +1620,7 @@
 			"price": "100",
 			"express": "10¥",
 			"sales":"",
-			"totalPrice": "1000",
+			"priceSum": 1234，
 			"grade": 5.0,
 			"description": "xxx",
 			"status": "待付款"
@@ -1604,53 +1659,16 @@
 	"key": "timestamp + md5"
 }
 ```
-### 付款
+
+
+
+
+
+### 获取待发货的所有商品信息
 ```
-//8个一页
 {
 	"data": {
-		"goods":[{
-			"ID": 1
-			"name": "",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"grade": 5.0,
-			"description": "xxx",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"ID": 2,
-			"name": "",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"grade": 5.0,
-			"description": "xxx",
-			"catalog": "",
-			"subCatalog": ""
-			},
-			{
-			"ID": 3,
-			"name": "",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000",
-			"grade": 5.0,
-			"description": "xxx",
-			"catalog": "",
-			"subCatalog": ""
-			}],
+		},
 	"url": {
 		"self": "route",
 		"next": "route",
@@ -1662,7 +1680,6 @@
 		"second": ""
 	},
 	"key": "timestmap + md5"
-		}
 }
 ```
 1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
@@ -1692,8 +1709,15 @@
 成功
 
 ```
+//8个一页
 {
 	"data": {
+		"goods": [
+			"",
+			"",
+			"",
+			""	
+			]
 		},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -1702,8 +1726,7 @@
 
 
 
-
-### 待发货
+### 获取待收货的所有商品信息
 ```
 {
 	"data": {
@@ -1751,158 +1774,12 @@
 //8个一页
 {
 	"data": {
-		"goods": [{
-			"ID": 1,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待发货",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 2,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待发货",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 3,
-			"name": "xxx",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"status": "待发货",
-			"time": "未加密的时间戳"
-		}]
-
-	},
-	"status": "success",
-	"key": "timestamp + md5"
-}
-```
-
-
-
-### 待收货
-```
-{
-	"data": {
-		},
-	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 1001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 1002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检验是否有sharer。如果有则备份，没有则跳过
-
-成功
-
-```
-//8个一页
-{
-	"data": {
-		"goods": [{
-			"ID": 1,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"logistics": "",
-			"status": "待收货",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 2,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"logistics": "",
-			"status": "待收货",
-			"time": "未加密的时间戳"
-		}, {
-			"ID": 3,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"logistics": "",
-			"status": "待收货",
-			"time": "未加密的时间戳"
-		}]
+		"goods": [
+			"",
+			"",
+			"",
+			""	
+			]
 
 	},
 	"status": "success",
@@ -1916,24 +1793,11 @@
 ```
 {
 	"data": {
-		"goods":{
-			"ID": 1，
-			"name": "",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"catalog": "",
-			"subCatalog": ""
+		"goodsID":1,
+		"order":1
 			},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -1985,24 +1849,12 @@
 {
 	"data": {
 		"goods":{
-			"ID": 1，
-			"name": "",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"catalog": "",
-			"subCatalog": ""，
+			"goodsID": 1,
+			"order": 1,
 			"reason": ""
 			},
 	"url": {
-		"self": "route",
-		"next": "route",
-		"pre": "route"
+		"self": "route"
 	},
 	"sharer": {
 		"angel": "",
@@ -2042,7 +1894,6 @@
 ```
 {
 	"data": {
-		"msg": "请等待卖家确认"
 		},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -2055,19 +1906,10 @@
 {
 	"data": {
 		"goods":{
-			"ID": 1，
-			"name": "",
-			"image": "",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"totalPrice": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
-			"catalog": "",
-			"subCatalog": ""，
-			"reason": ""
+			"goodsID": 1,
+			"order": 1,
+			"reason": "",
+			"request": ""
 			},
 	"url": {
 		"self": "route",
@@ -2112,7 +1954,6 @@
 ```
 {
 	"data": {
-		"msg": "请等待卖家重新发货"
 		},
 	"status": "success",
 	"key": "timestamp + md5"
