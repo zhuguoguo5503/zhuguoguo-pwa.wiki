@@ -283,3 +283,39 @@
 	"key": "timestamp + md5"
 }
 ```
+### 错误1701
+检测收件人姓名是否为空——为空
+```
+{
+	"data": {
+		"msg": "收件人姓名不能为空!",
+		"msgCode": 1701
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+### 错误1702
+检测所在地区是否已经选择——未选择
+```
+{
+	"data": {
+		"msg": "请选择所在地区!",
+		"msgCode": 1702
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+### 错误1703
+检测详细收货地址是否已经填写——未填写
+```
+{
+	"data": {
+		"msg": "请填写详细收货地址!",
+		"msgCode": 1703
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
