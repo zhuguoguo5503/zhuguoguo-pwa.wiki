@@ -1402,6 +1402,9 @@
 ```
 {
 	"data": {
+		"phone": "",		
+		"consignee": "",
+		"homeLocation": "",
 		"address": ""
 		},
 	"url": {
@@ -1422,6 +1425,7 @@
 }
 ```
 2. 验证url.self是否相同。如果不同。
+
 ```
 {
 	"data": {
@@ -1432,13 +1436,68 @@
 	"key": "timestamp + md5"
 }
 ```
-
+3. 检测手机号是否为空——手机号为空
+```
+{
+	"data": {
+		"msg": "手机号不能为空!",
+		"msgCode": 1101
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检测手机号格式——手机号格式错误
+```
+{
+	"data": {
+		"msg": "手机号格式格式错误!",
+		"msgCode": 1102
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测收件人姓名是否为空——为空
+```
+{
+	"data": {
+		"msg": "收件人姓名不能为空!",
+		"msgCode": 1701
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+6. 检测所在地区是否已经选择——未选择
+```
+{
+	"data": {
+		"msg": "请选择所在地区!",
+		"msgCode": 1702
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+7. 检测详细收货地址是否已经填写——未填写
+```
+{
+	"data": {
+		"msg": "请填写详细收货地址!",
+		"msgCode": 1703
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
 
 成功
 
 ```
 {
 	"data": {
+		"receiverAddressID": 1
 		},
 	"status":"success",
 	"key": "timestamp + md5"
