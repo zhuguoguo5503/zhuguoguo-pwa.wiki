@@ -2054,21 +2054,18 @@
 			"address": "",
 			"consignee": "",
 			"phone": ""
-			},
-		"store": "",		
-		"goods": {
-			"id": 1,
-			"name": "",
-			"image": "",
-			"catalog": "xxx",
-			"subCatalog": "xxx",
-			"count": "",
-			"price": "100¥",
-			"express": "10¥",
-			"sales":"",
-			"priceSum": "1000¥",
-			"grade": 5.0,
-			"description": "xxx",
+			},	
+		"goods": [
+			"",
+			"",
+			"",
+			""
+			],
+		"priceNum": {
+			"goodsPrice": "1000¥",
+			"": "1000¥",
+
+			
 		},
 	"status": "success",
 	"key": "timestamp + md5"
