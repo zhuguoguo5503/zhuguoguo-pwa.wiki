@@ -2108,28 +2108,58 @@
 ```
 {
 	"data": {
-		"logistics": "",
-		"receiverAddress":{ 
-			"address": "",
-			"consignee": "",
-			"phone": ""
-			},	
+		"logistics": [],
+		"receiverAddressID": 1,
 		"goods": [
-			"",
-			"",
-			"",
-			""
+			{"ID": 1,
+			"name": "",
+			"image": "",
+			"catalog": "xxx",
+			"subCatalog": "xxx",
+			"count": 3,
+			"price": "100¥",
+			"sales":"",
+			"description": "xxx"},
+			{"ID": 2,
+			"name": "",
+			"image": "",
+			"catalog": "xxx",
+			"subCatalog": "xxx",
+			"count": 3,
+			"price": "100¥",
+			"sales":"",
+			"description": "xxx"},
+			{"ID": 3,
+			"name": "",
+			"image": "",
+			"catalog": "xxx",
+			"subCatalog": "xxx",
+			"count": 3,
+			"price": "100¥",
+			"sales":"",
+			"description": "xxx"}
 			],
-		"priceNum": {
-			"goodsPrice": "1000¥",
-			"": "1000¥",
-
-			
-		},
+		"price": {
+			"goodsPrice": "900¥",
+			"expressPrice": "10¥",
+			"orderPrice": "910¥",
+			"actualPayment": "910¥"	
+			},
+		"orderNum": 123456789
+		"time": {
+			"startTime": "",
+			"payTime": "",
+			"deliveryTime": "",
+			"completeTime": ""
+			},
+},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
+
+
+
 
 
 ### 客服中心
