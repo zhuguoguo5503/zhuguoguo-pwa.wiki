@@ -773,11 +773,12 @@
 ```
 
 
-## 加入购物车
+## 加入购物车（点单、套餐）
 ```
 {
 	"data": {
 		"id": 1
+		}，
 	"url": {
 		"self": "route"
 	},
@@ -825,12 +826,130 @@
 }
 ```
 
+## 获取点单列表
+```
+{
+	"data": {
+		}，
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+成功：
+```
+{
+	"data": {
+		"goods": []
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+## 获取套餐列表
+```
+{
+	"data": {
+		}，
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+成功：
+```
+{
+	"data": {		
+		"goods": []
+		},
+	"url": {
+		"self": "route",
+		"next": "route",
+		"pre": "route"
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+
 ## 预约
 ```
 {
 	"data": {
-		"id": 1
-	},
+		"storeID": 1
+		},
 	"url": {
 		"self": "route"
 	},
@@ -867,12 +986,19 @@
 }
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
-4. 生成二维码链接，并向手机请求打开用户想要分享的软件（微信、微博）
+
 
 成功：
 ```
 {
-	"data": {},
+	"data": {
+		"itemname": "",
+		"itemtime": "",
+		"itemstatus": "已被人预定；可预约",
+		"image": "",
+		"time": "显示可预约时间",
+		"replyCountDown": "15minutes"
+		},
 	"status": "success",
 	"key": "timestamp + md5"
 }
