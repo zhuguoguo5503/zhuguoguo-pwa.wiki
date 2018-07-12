@@ -2363,64 +2363,7 @@
 }
 ```
 
-### 获得订单中运费险信息
-```
-{
-	"data": {
-		"order": 1
-		},
-	"url": {
-		"self": "route",
-	},
-	"sharer": {
-		"angel": "",
-		"first": "",
-		"second": ""
-	},
-	"key": "timestmap + md5"
-}
-```
-1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
-```
-{
-	"data": {
-		"msg": "链接超时!",
-		"msgCode": 1001
-	},
-	"status": "warning",
-	"key": "timestamp + md5"
-}
-```
-2. 验证url.self是否相同。如果不同。
-```
-{
-	"data": {
-		"msg": "请求失败!",
-		"msgCode": 1002
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-3. 检验是否有sharer。如果有则备份，没有则跳过
 
-成功
-
-```
-{
-	"data": {
-		"freightInsurance": {
-				"ID": 1,
-				"name": "运费险",
-				"description": "",
-				"price": "0¥",
-				"status": "",
-			},
-		}，
-	"status": "success",
-	"key": "timestamp + md5"
-}
-```
 
 ### 获得订单价格信息
 ```
@@ -2472,7 +2415,6 @@
 			"goodsPrice": "900¥",
 			"expressPrice": "10¥",
 			"orderPrice": "910¥",
-			"freightInsurance": "0¥",
 			"actualPayment": "910¥"	
 			},
 	"status": "success",
@@ -2592,14 +2534,11 @@
 }
 ```
 
-
-
-### 获得运费险状态信息
+### 获得物流详细信息
 ```
 {
 	"data": {
 		"order": 1
-		"freightInsuranceID": 1
 		},
 	"url": {
 		"self": "route",
@@ -2641,14 +2580,13 @@
 ```
 {
 	"data": {
-		"time": {
-			"startTime": "",
-			"payTime": "",
-			"deliveryTime": "",
-			"refundTime": "",
-			"completeTime": ""
-			},
-		}，
+		"status": "",
+		"logisticsPosition": "",
+		"courier": "",
+		"logisticsNum": "",
+		"details": "",
+
+		},
 	"status": "success",
 	"key": "timestamp + md5"
 }
