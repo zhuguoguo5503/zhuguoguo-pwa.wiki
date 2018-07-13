@@ -114,7 +114,7 @@
 }
 ```
 
-## 获取所有店铺
+## 获取所有店铺列表
 
 ```
 {
@@ -229,6 +229,7 @@
 	"key": "timestamp + md5"
 }
 ```
+
 
 ## 获取店铺所有商品评论（进入店铺）
 ```
@@ -884,7 +885,7 @@
 		"time": "",
 		"goodsStatus": "已被预定；可预约",
 		"image": "",
-		"price": "",
+		"price": "", 
 		"sales": [
 			"",
 			"",
@@ -1056,28 +1057,105 @@
 }
 ```
 3. 检验是否有sharer。如果有则备份，没有则跳过
-4. 检验是否已经登录，已经登录——跳过，未登录——显示登录-注册页面
 
 
 成功：
 ```
 {
 	"data": {
-		"name": "",
-		"time": "",
-		"goodsStatus": "已被预定；可预约",
-		"image": "",
-		"price": "",
-		"sales": [
-			"",
-			"",
-			"",
-			""
-			],
-		"description": "xxx",
-		"catalog": "",
-		"subCatalog": "",
-		"replyCountDown": "15minutes"
+		"order": 1，
+		"time": ""
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+## 预约——直接点单（不可取消）
+```
+{
+	"data": {
+		"goods": [{
+			"id": 1,
+			"name": "",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales": "",
+			"descriptioin": "xxx",
+			"catalog": "",
+			"subCatalog": ""
+		}, {
+			"id": 1,
+			"name": "",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales": "",
+			"descriptioin": "xxx",
+			"catalog": "",
+			"subCatalog": ""
+		}, {
+			"id": 1,
+			"name": "",
+			"image": "",
+			"count": "",
+			"price": "100¥",
+			"express": "10¥",
+			"sales": "",
+			"descriptioin": "xxx",
+			"catalog": "",
+			"subCatalog": ""
+		}],
+		"priceSum": 1234，
+		"time": ""
+		},
+	"url": {
+		"self": "route"
+		},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+		},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功：
+```
+{
+	"data": {
+		"id": 1,
+		"order": 123
 		},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -1194,7 +1272,7 @@
 ## 直接购买(生成订单)
 ```
 {
-	"data": [
+	"data": {
 		"id": 1,
 		"name": "",
 		"image": "",
@@ -1203,10 +1281,10 @@
 		"express": "10¥",
 		"sales":"",
 		"totalPrice": "1000",
-		"intro": "xxx",
+		"descriptions": "xxx",
 		"catalog": "",
 		"subCatalog": ""
-	],
+		},
 	"url": {
 		"self": "route"
 	},
@@ -1252,9 +1330,6 @@
 		"id": 1
 		"order": 123
 		},
-	"url": {
-		"self": "route"
-	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
@@ -1298,10 +1373,10 @@
 			"subCatalog": ""
 		}],
 		"priceSum": 1234
-	},
+		},
 	"url": {
 		"self": "route"
-	},
+		},
 	"sharer": {
 		"angel": "",
 		"first": "",
@@ -1344,9 +1419,6 @@
 		"id": 1
 		"order": 123
 		},
-	"url": {
-		"self": "route"
-	},
 	"status": "success",
 	"key": "timestamp + md5"
 }
