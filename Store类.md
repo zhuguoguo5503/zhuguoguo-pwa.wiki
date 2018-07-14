@@ -655,7 +655,125 @@
 }
 ```
 
+## 获取店铺销量及剩余商品数量信息
 
+```
+{
+	"data": {
+		"id": 1
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 2001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 2002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功：
+
+```
+{
+	"data": {
+		"sold": 10000,
+		"num": 5000
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+## 获取店铺优惠活动信息
+
+```
+{
+	"data": {
+		"id": 1
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 2001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 2002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功：
+
+```
+{
+	"data": {
+		"sales": [
+			"",
+			"",
+			""
+			]},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
 
 ## 获取店铺所有商品评论（进入店铺）
 ```
