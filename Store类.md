@@ -712,7 +712,7 @@
 }
 ```
 
-## 获取店铺销量及剩余商品数量信息
+## 获取店铺销量信息
 
 ```
 {
@@ -763,8 +763,7 @@
 ```
 {
 	"data": {
-		"sold": 10000,
-		"num": 5000
+		"sold": 10000
 	},
 	"status": "success",
 	"key": "timestamp + md5"
@@ -1503,7 +1502,186 @@
 	"key": "timestamp + md5"
 }
 ```
+## 获取商品名字简介和整体评分星数
 
+```
+{
+	"data": {
+		"id": 1
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 2001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 2002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功：
+
+```
+{
+	"data": {
+		"name": ""，
+		"description": ""，
+		"grade": 5.0
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+## 获取商品销量单价和剩余数量
+
+```
+{
+	"data": {
+		"id": 1
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 2001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 2002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功：
+
+```
+{
+	"data": {
+		"sold": 10000，
+		"price": 100¥，
+		"num": 5000
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+## 获取商品优惠信息
+```
+{
+	"data": {
+		"id": 1
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 2001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 2002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功：
+
+```
+{
+	"data": {
+		"sales": [
+			""，
+			""，
+			"",
+			""
+		]},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
 
 ## 成长值上限检测
 ```
