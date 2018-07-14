@@ -1866,8 +1866,24 @@
 			],
 		"description": "xxx",
 		"catalog": "",
-		"subCatalog": "",
-		"replyCountDown": "15minutes"
+		"subCatalog": ""
+		},
+		{
+		"id": "",
+		"name": "",
+		"time": "",
+		"goodsStatus": "已被预定；可预约",
+		"image": "",
+		"price": "",
+		"sales": [
+			"",
+			"",
+			"",
+			""
+			],
+		"description": "xxx",
+		"catalog": "",
+		"subCatalog": ""
 		},
 		{
 		"id": "",
@@ -1885,25 +1901,6 @@
 		"description": "xxx",
 		"catalog": "",
 		"subCatalog": "",
-		"replyCountDown": "15minutes"
-		},
-		{
-		"id": "",
-		"name": "",
-		"time": "",
-		"goodsStatus": "已被预定；可预约",
-		"image": "",
-		"price": "",
-		"sales": [
-			"",
-			"",
-			"",
-			""
-			],
-		"description": "xxx",
-		"catalog": "",
-		"subCatalog": "",
-		"replyCountDown": "15minutes"
 		}],
 	"url": {
 		"self": "route"，
@@ -1916,7 +1913,7 @@
 ```
 
 
-## 获得预约项目详情
+## 获得预约项目名字和简介
 ```
 {
 	"data": {
@@ -1967,25 +1964,190 @@
 {
 	"data": {
 		"name": "",
-		"time": "",
+		"description": "xxx"
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+## 选择预约项目的时间，获得当日商品的可预约状态
+```
+{
+	"data": {
+		"goodsID": 1,
+		"time": ""
+		},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+成功：
+```
+{
+	"data": {
 		"goodsStatus": "已被预定；可预约",
-		"image": "",
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+## 获得预约项目的单价和优惠信息
+```
+{
+	"data": {
+		"goodsID": 1,
+		"time": ""
+		},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+成功：
+```
+{
+	"data": {
 		"price": "",
 		"sales": [
 			"",
 			"",
 			"",
 			""
-			],
-		"description": "xxx",
-		"catalog": "",
-		"subCatalog": "",
-		"replyCountDown": "15minutes"
+			]
 		},
 	"status": "success",
 	"key": "timestamp + md5"
 }
 ```
+## 获得预约项目的图片信息
+```
+{
+	"data": {
+		"goodsID": 1,
+		"time": ""
+		},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+成功：
+```
+{
+	"data": {
+		"image": ""
+		},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+
 ## 预约——付订金
 ```
 {
