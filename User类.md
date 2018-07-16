@@ -2740,5 +2740,137 @@
 }
 ```
 
+### 获取所有我发表的文章（我的发表）
+```
+{
+	"data": {
+		},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+成功
+
+```
+{
+	"data": [{
+		"ID": 1,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwardNum": 100,
+		"attentionsNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 2,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwardNum": 100,
+		"attentionsNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"
+	}, {
+		"ID": 3,
+		"title": "xxx",
+		"image": "",
+		"author": "xxx",
+		"forwardNum": 100,
+		"attentionsNum": 100,
+		"praise": 100,
+		"intro": "",
+		"time": "未加密的时间戳"		
+	}],
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+### 获取我的粉丝数量（我的粉丝）
+```
+{
+	"data": {
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+
+成功
+
+```
+{
+	"data": {
+		"fansNum":100
+	},
+	"status": "success",
+	"key": "timestamp + md5"
+}
+```
+
+
+
 
 ### 未写：请求商家客服；申请仲裁
