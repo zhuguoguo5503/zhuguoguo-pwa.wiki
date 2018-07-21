@@ -2153,7 +2153,8 @@
 {
 	"data": {
 		"goodsID": 1,
-		"time": ""
+		"time": ""，
+		"otherPhone": ""
 		},
 	"url": {
 		"self": "route"
@@ -2245,7 +2246,8 @@
 			"subCatalog": ""
 		}],
 		"priceSum": 1234，
-		"time": ""
+		"time": ""，
+		"otherPhone": ""
 		},
 	"url": {
 		"self": "route"
