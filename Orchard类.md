@@ -583,7 +583,7 @@
 {
 	"data": {
 		"treeExp": ""，
-		"treeExp": ""
+		"fruitExp": ""
 	},
 	"status": "success",
 	"key": "timestamp + md5"
