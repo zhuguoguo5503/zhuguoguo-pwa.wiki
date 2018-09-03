@@ -385,6 +385,93 @@
 
 
 
+## 上传商品
+
+```
+{
+	"data": {
+		"image": "",
+		"name": "",
+		"catalog": "",
+		"subCatalog": "",
+		"price": "",
+		"sum": "",
+		"sales": "",
+		"description": ""
+			},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 5001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 5002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检验商品图片是否符合要求——不符合要求
+```
+{
+	"data": {
+		"msg": "图片规格不符合要求，请重新上传!",
+		"msgCode": 5502
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检验商品名字是否符合要求——不符合要求
+```
+{
+	"data": {
+		"msg": "商品名称不合法，请重新输入!",
+		"msgCode": 5503
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检验商品商品是否加入分类
+```
+{
+	"data": {
+		"msg": "请给商品添加类别!",
+		"msgCode": 5504
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
 
 
 
