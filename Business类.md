@@ -553,7 +553,7 @@
 ```
 
 
-### 忘记密码（发送短信验证码）
+## 忘记密码（发送短信验证码）
 ```
 {
 	"data": {
@@ -620,3 +620,80 @@
 	}
 ```
 
+
+## 短信验证
+```
+{
+	"data": {
+		"phone": "",
+		"code": ""
+		}，
+	"url": {
+		"self": "route",
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 5001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 5002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+3. 检测手机短信验证码是否为空——短信验证码为空
+```
+{
+	"data": {
+		"msg": "短信验证码为空",
+		"msgCode": 5301
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+4. 检测手机短信验证码是否正确——不正确，短信验证码错误
+```
+{
+	"data": {
+		"msg": "短信验证码错误",
+		"msgCode": 5302
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+```
+{
+	"data": {
+		"id": "",
+		"token": "",
+		"balance": "¥10000",
+		"friendsNum": 50,
+		"phone": "",
+		"image": "",
+		"catalog": "",
+		"homeLocation": ""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
