@@ -6,7 +6,7 @@
 		"password": "",
 		"passwordConfirm": "",
 		"code": "",
-		"authCode": ""，
+		"authCode": "",
 		"license": ""
 	},
 	"url": {
