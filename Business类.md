@@ -6,7 +6,8 @@
 		"password": "",
 		"passwordConfirm": "",
 		"code": "",
-		"authCode": ""
+		"authCode": ""，
+		"license": ""
 	},
 	"url": {
 		"self": "route"
@@ -160,15 +161,13 @@
 ```
 
 
-## 登录
+## 手机验证码登录
 
 ```
 {
 	"data": {
 		"phone": "",
-		"password": "",
-		"code": "",
-		"authCode": ""
+		"code": ""
 	},
 	"url": {
 		"self": "route"
@@ -229,30 +228,9 @@
 }
 ```
 
-6. 检测密码是否为空——密码为空
-```
-{
-	"data": {
-		"msg": "密码不能为空",
-		"msgCode": 5201
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
 
-7. 登录检测密码是否正确——密码错误
-```
-{
-	"data": {
-		"msg": "密码错误",
-		"msgCode": 5204
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-8. 检测账号是否被禁止登陆——账号被禁止登陆
+
+6. 检测账号是否被禁止登陆——账号被禁止登陆
 ```
 {
 	"data": {
@@ -263,18 +241,8 @@
 	"key": "timestamp + md5"
 }
 ```
-9. 检测验证码是否为空——不为空，验证码错误
-```
-{
-	"data": {
-		"msg": "验证码错误",
-		"msgCode": 5003
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-10. 检测手机短信验证码是否为空——短信验证码为空
+
+7. 检测手机短信验证码是否为空——短信验证码为空
 ```
 {
 	"data": {
@@ -285,7 +253,7 @@
 	"key": "timestamp + md5"
 }
 ```
-11. 检测手机短信验证码是否正确——不正确，短信验证码错误
+8. 检测手机短信验证码是否正确——不正确，短信验证码错误
 ```
 {
 	"data": {
@@ -300,10 +268,13 @@
 ```
 {
 	"data": {
-		"id":"",
-		"token":"",
-		"phone":"",
-		"image":""
+		"id": "",
+		"token": "",
+		"friendsNum": 50,
+		"phone": "",
+		"image": "",
+		"catalog": "",
+		"homeLocation": ""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
