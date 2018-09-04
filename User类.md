@@ -377,7 +377,6 @@
 	"data": {
 		"id": "",
 		"token": "",
-		"balance": "¥10000",
 		"friendsNum": 50,
 		"phone": "",
 		"nickName": "",
