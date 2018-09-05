@@ -3,11 +3,7 @@
 {
 	"data": {
 		"phone": "",
-		"password": "",
-		"passwordConfirm": "",
-		"code": "",
-		"authCode": "",
-		"license": ""
+		"code": ""
 	},
 	"url": {
 		"self": "route"
@@ -80,52 +76,8 @@
 }
 ```
 
-7. 检测密码是否为空——密码为空
-```
-{
-	"data": {
-		"msg": "密码不能为空",
-		"msgCode": 5201
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-8. 检测密码是否符合要求——密码不符合要求
-```
-{
-	"data": {
-		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 5202
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-9. 确认密码——两次输入的密码不一致
-```
-{
-	"data": {
-		"msg": "两次输入的密码不一致",
-		"msgCode": 5203
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
-10. 检测验证码是否为空——不为空，验证码错误
-```
-{
-	"data": {
-		"msg": "验证码错误",
-		"msgCode": 5003
-	},
-	"status": "error",
-	"key": "timestamp + md5"
-}
-```
 
-11. 检测手机短信验证码是否为空——短信验证码为空
+7. 检测手机短信验证码是否为空——短信验证码为空
 ```
 {
 	"data": {
@@ -136,7 +88,7 @@
 	"key": "timestamp + md5"
 }
 ```
-12. 检测手机短信验证码是否正确——不正确，短信验证码错误
+8. 检测手机短信验证码是否正确——不正确，短信验证码错误
 ```
 {
 	"data": {
@@ -151,9 +103,11 @@
 ```
 {
 	"data": {
-		"id": "",
-		"token": "",
-		"phone": ""
+		"id":"",
+		"phone":"",
+		"image":"",
+		"token":""，
+		"homeLocation":""
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -662,6 +616,102 @@
 		"image": "",
 		"catalog": "",
 		"homeLocation": ""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+## 我要开店(身份证类信息录入)
+```
+{
+	"data": {
+		"ID": "",
+		"name": "",
+		"cardNo": "",
+		"cardImage": {
+			"positive": "",
+			"negative": "",
+			"personAndCard": ""
+				}
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 5001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 5002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检测身份证姓名是否为空——身份证姓名为空
+```
+{
+	"data": {
+		"msg": "身份证姓名不能为空!",
+		"msgCode": 5401
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测身份证号码是否为空——身份证号码为空
+```
+{
+	"data": {
+		"msg": "身份证号码不能为空!",
+		"msgCode": 5402
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+6. 检测身份证姓名和号码是否相符——身份证姓名和号码不相符
+```
+{
+	"data": {
+		"msg": "身份证姓名和号码不相符!",
+		"msgCode": 5403
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+
+成功
+```
+{
+	"data": {
 		},
 	"status":"success",
 	"key": "timestamp + md5"
