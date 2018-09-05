@@ -706,6 +706,73 @@
 }
 ```
 
+7. 检测上传身份证照片是否为空——为空
+```
+{
+	"data": {
+		"msg": "请按要求上传您的身份证照片!",
+		"msgCode": 5403
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+## 我要开店(营业执照信息)***（存疑，是否能够找到接口进行识别）
+```
+{
+	"data": {
+		"image": "",
+		"licenseImage": "",
+		"licenseNo": ""			
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 5001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 5002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
 
 
 成功
