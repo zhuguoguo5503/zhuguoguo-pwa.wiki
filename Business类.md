@@ -1,4 +1,4 @@
-## 商家注册（未写完）
+## 商家端手机注册（未写完）
 ```
 {
 	"data": {
@@ -113,7 +113,132 @@
 	"key": "timestamp + md5"
 	}
 ```
+## 商家端邮箱注册（未写完）
+```
+{
+	"data": {
+		"mail": "",
+		"password": ""，
+		"passwordConfirm": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 5001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 5002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
 
+
+
+4.检测邮箱是否为空——邮箱为空
+```
+{
+	"data": {
+		"msg": "请填写您的邮箱地址!",
+		"msgCode": 5801
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测邮箱格式——邮箱格式错误
+```
+{
+	"data": {
+		"msg": "请填写正确的邮箱地址!",
+		"msgCode": 1802
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+6. 检测邮箱唯一性——邮箱不唯一
+```
+{
+	"data": {
+		"msg": "邮箱已被注册!",
+		"msgCode": 1803
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+7. 检测密码是否为空——密码为空
+```
+{
+	"data": {
+		"msg": "密码不能为空",
+		"msgCode": 5201
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+8. 检测密码是否符合要求——密码不符合要求
+```
+{
+	"data": {
+		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
+		"msgCode": 5202
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+9. 确认密码——两次输入的密码不一致
+```
+{
+	"data": {
+		"msg": "两次输入的密码不一致",
+		"msgCode": 5203
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
 
 ## 手机验证码登录
 
