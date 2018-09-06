@@ -32,20 +32,20 @@
 ```
 {
 	"data": {
-		"msg": "验证码错误",
+		"msg": "验证码错误!",
 		"msgCode": 1003
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
-### 错误 1003
+### 错误 1004
 检测验证码是否为空——为空
 ```
 {
 	"data": {
 		"msg": "请填写验证码!",
-		"msgCode": 1002
+		"msgCode": 1004
 	},
 	"status": "error",
 	"key": "timestamp + md5"
