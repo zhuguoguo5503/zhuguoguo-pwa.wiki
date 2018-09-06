@@ -39,6 +39,18 @@
 	"key": "timestamp + md5"
 }
 ```
+### 错误 1003
+检测验证码是否为空——为空
+```
+{
+	"data": {
+		"msg": "请填写验证码!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
 
 # phone类错误
 
