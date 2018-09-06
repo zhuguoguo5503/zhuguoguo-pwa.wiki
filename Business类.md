@@ -831,7 +831,7 @@
 {
 	"data": {
 		"msg": "请选择您的店铺类型!",
-		"msgCode": ****
+		"msgCode": 5505
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -843,35 +843,60 @@
 {
 	"data": {
 		"msg": "请填写您的店铺名字!",
-		"msgCode": ****
+		"msgCode": 5506
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+6. 检验商品名字是否符合要求——不符合要求
+```
+
+{
+	"data": {
+		"msg": "商品名称不合法，请重新输入!",
+		"msgCode": 5503
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
 
-6. 检测店铺地址是否为空——为空
+7. 检测店铺地址是否为空——为空
 ```
 {
 	"data": {
 		"msg": "请填写您的店铺地址!",
-		"msgCode": ****
+		"msgCode": 5507
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
 
-7. 检测店铺照片是否上传——未上传
+8. 检测店铺照片是否上传——未上传
 ```
 {
 	"data": {
 		"msg": "请上传您的店铺照片!",
-		"msgCode": ****
+		"msgCode": 5508
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
+```
+9. 检验商品图片是否符合要求——不符合要求
+```
+
+{
+	"data": {
+		"msg": "图片规格不符合要求，请重新上传!",
+		"msgCode": 5502
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+
 ```
 
 成功
