@@ -410,3 +410,42 @@
 	"key": "timestamp + md5"
 }
 ```
+
+# 邮箱类错误
+
+### 错误1801
+检测邮箱是否为空——邮箱为空
+```
+{
+	"data": {
+		"msg": "请填写您的邮箱地址!",
+		"msgCode": 1801
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+### 错误1802
+检测邮箱格式——邮箱格式错误
+```
+{
+	"data": {
+		"msg": "请填写正确的邮箱地址!",
+		"msgCode": 1802
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+### 错误1803
+检测邮箱唯一性——邮箱不唯一
+```
+{
+	"data": {
+		"msg": "邮箱已被注册!",
+		"msgCode": 1803
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
