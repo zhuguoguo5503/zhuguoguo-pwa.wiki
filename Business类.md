@@ -21,7 +21,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -32,7 +32,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -47,7 +47,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 5101
+		"msgCode": 1101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -58,7 +58,7 @@
 {
 	"data": {
 		"msg": "手机号格式格式错误!",
-		"msgCode": 5102
+		"msgCode": 1102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -69,7 +69,7 @@
 {
 	"data": {
 		"msg": "手机号已被注册!",
-		"msgCode": 5103
+		"msgCode": 1103
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -82,7 +82,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 5301
+		"msgCode": 1301
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -93,7 +93,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 5302
+		"msgCode": 1302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -137,7 +137,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -148,7 +148,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -163,7 +163,7 @@
 {
 	"data": {
 		"msg": "请填写您的邮箱地址!",
-		"msgCode": 5801
+		"msgCode": 1801
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -198,7 +198,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 5201
+		"msgCode": 1201
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -211,7 +211,7 @@
 {
 	"data": {
 		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 5202
+		"msgCode": 1202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -224,7 +224,7 @@
 {
 	"data": {
 		"msg": "两次输入的密码不一致",
-		"msgCode": 5203
+		"msgCode": 1203
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -264,7 +264,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -275,7 +275,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -288,7 +288,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 5101
+		"msgCode": 1101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -300,7 +300,7 @@
 {
 	"data": {
 		"msg": "手机号未注册!",
-		"msgCode": 5104
+		"msgCode": 1104
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -314,7 +314,7 @@
 {
 	"data": {
 		"msg": "账号异常!",
-		"msgCode": 5105
+		"msgCode": 1105
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -326,7 +326,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 5301
+		"msgCode": 1301
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -337,7 +337,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 5302
+		"msgCode": 1302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -359,6 +359,150 @@
 	"key": "timestamp + md5"
 	}
 ```
+
+
+## 邮箱登录
+
+```
+{
+	"data": {
+		"mail": "",
+		"password": "",
+		"code": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检测邮箱是否为空——邮箱为空
+```
+{
+	"data": {
+		"msg": "请填写您的邮箱地址!",
+		"msgCode": 1801
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+5. 检测邮箱格式——邮箱格式错误
+```
+{
+	"data": {
+		"msg": "请填写正确的邮箱地址!",
+		"msgCode": 1802
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+6. 检测密码是否为空——密码为空
+```
+{
+	"data": {
+		"msg": "密码不能为空",
+		"msgCode": 1201
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+7. 登录检测密码是否正确——密码错误
+```
+{
+	"data": {
+		"msg": "密码错误",
+		"msgCode": 1204
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+8. 检测账号是否被禁止登陆——账号被禁止登陆
+```
+{
+	"data": {
+		"msg": "账号异常!",
+		"msgCode": 1105
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+9. 检测验证码是否为空——为空
+```
+{
+	"data": {
+		"msg": "请填写验证码",
+		"msgCode": ****
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+10. 检测验证码是否为空——不为空，验证码错误
+```
+{
+	"data": {
+		"msg": "验证码错误",
+		"msgCode": 1003
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+```
+{
+	"data": {
+		"id": "",
+		"token": "",
+		"phone": "",
+		"mail": "",
+		"image": "",
+		"homeLocation": ""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
 
 
 
