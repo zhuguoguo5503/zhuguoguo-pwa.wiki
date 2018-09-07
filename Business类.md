@@ -1265,3 +1265,69 @@
 	"key": "timestamp + md5"
 	}
 ```
+
+## 步行街（设置广告牌）（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": "",
+		"advertising": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检测广告语长度是否超出规定——超出规定长度
+```
+{
+	"data": {
+		"msg": "请将字数限定在**字内",
+		"msgCode": 1510
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
