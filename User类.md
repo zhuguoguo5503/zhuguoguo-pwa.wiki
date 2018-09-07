@@ -907,7 +907,7 @@
 ```
 
 
-### 修改手机号（需短信验证）
+### 修改绑定手机号（需短信验证）
 ```
 {
 	"data": {
@@ -1079,6 +1079,88 @@
 		"nickName": "",
 		"image": "",
 		"homeLocation": ""
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+### 邮箱修改绑定手机号（需邮箱验证）（未写完）
+```
+{
+	"data": {
+		"id":"",
+		"mail":""
+		},
+	"url": {
+		"self": "route"
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检测邮箱账号是否为空——为空
+```
+{
+	"data": {
+		"msg": "请填写您的邮箱地址!",
+		"msgCode": 1801
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+4. 检测邮箱账号格式是否符合标准——不符合
+```
+{
+	"data": {
+		"msg": "请填写正确的邮箱地址!",
+		"msgCode": 1802
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测邮箱唯一性——不唯一
+```
+{
+	"data": {
+		"msg": "邮箱已被注册!",
+		"msgCode": 1803
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+
+```
+{
+	"data": {
 		},
 	"status":"success",
 	"key": "timestamp + md5"
@@ -2880,6 +2962,86 @@
 }
 ```
 
+### 绑定邮箱（未完成）
+```
+{
+	"data": {
+		"id":""，
+		"mail":""
+		},
+	"url": {
+		"self": "route",
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检测邮箱账号是否为空——为空
+```
+{
+	"data": {
+		"msg": "请填写您的邮箱地址!",
+		"msgCode": 1801
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+4. 检测邮箱账号格式是否符合标准——不符合
+```
+{
+	"data": {
+		"msg": "请填写正确的邮箱地址!",
+		"msgCode": 1802
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+5. 检测邮箱唯一性——不唯一
+```
+{
+	"data": {
+		"msg": "邮箱已被注册!",
+		"msgCode": 1803
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+成功
+
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
 
 
 
