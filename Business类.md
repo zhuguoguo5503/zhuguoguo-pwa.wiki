@@ -468,7 +468,7 @@
 {
 	"data": {
 		"msg": "请填写验证码",
-		"msgCode": ****
+		"msgCode": 1004
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -534,7 +534,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -545,7 +545,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -558,7 +558,7 @@
 {
 	"data": {
 		"msg": "输入字符长度不符合要求（最长8个汉字，允许英文）!",
-		"msgCode": 5501
+		"msgCode": 1501
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -604,7 +604,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -615,7 +615,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -627,7 +627,7 @@
 {
 	"data": {
 		"msg": "图片规格不符合要求，请重新上传!",
-		"msgCode": 5502
+		"msgCode": 1502
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -638,7 +638,7 @@
 {
 	"data": {
 		"msg": "商品名称不合法，请重新输入!",
-		"msgCode": 5503
+		"msgCode": 1503
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -649,12 +649,35 @@
 {
 	"data": {
 		"msg": "请给商品添加类别!",
-		"msgCode": 5504
+		"msgCode": 1504
 	},
 	"status": "error",
 	"key": "timestamp + md5"
 }
 ```
+6. 检验商品是否设定价格——未设定价格
+```
+{
+	"data": {
+		"msg": "请给商品设定价格!",
+		"msgCode": 1504
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+7. 检验商品是否设定数量——未设定数量
+```
+{
+	"data": {
+		"msg": "请给商品设定数量!",
+		"msgCode": 1504
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
 
 
 成功
@@ -687,7 +710,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -698,7 +721,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -709,7 +732,7 @@
 {
 	"data": {
 		"msg": "密码不能为空",
-		"msgCode": 5201
+		"msgCode": 1201
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -720,7 +743,7 @@
 {
 	"data": {
 		"msg": "密码不符合要求(至少8位，仅支持英文与数字)",
-		"msgCode": 5202
+		"msgCode": 1202
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -731,7 +754,7 @@
 {
 	"data": {
 		"msg": "两次输入的密码不一致",
-		"msgCode": 5203
+		"msgCode": 1203
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -764,7 +787,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -775,7 +798,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -786,7 +809,7 @@
 {
 	"data": {
 		"msg": "手机号不能为空!",
-		"msgCode": 5101
+		"msgCode": 1101
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -797,7 +820,7 @@
 {
 	"data": {
 		"msg": "手机号格式错误!",
-		"msgCode": 5102
+		"msgCode": 1102
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -833,7 +856,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -844,7 +867,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -856,7 +879,7 @@
 {
 	"data": {
 		"msg": "短信验证码为空",
-		"msgCode": 5301
+		"msgCode": 1301
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -867,7 +890,7 @@
 {
 	"data": {
 		"msg": "短信验证码错误",
-		"msgCode": 5302
+		"msgCode": 1302
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -921,7 +944,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -932,7 +955,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -945,7 +968,7 @@
 {
 	"data": {
 		"msg": "身份证姓名不能为空!",
-		"msgCode": 5401
+		"msgCode": 1401
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -956,7 +979,7 @@
 {
 	"data": {
 		"msg": "身份证号码不能为空!",
-		"msgCode": 5402
+		"msgCode": 1402
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -968,7 +991,7 @@
 {
 	"data": {
 		"msg": "身份证姓名和号码不相符!",
-		"msgCode": 5403
+		"msgCode": 1403
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -980,7 +1003,7 @@
 {
 	"data": {
 		"msg": "请按要求上传您的身份证照片!",
-		"msgCode": 5403
+		"msgCode": 1403
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1022,7 +1045,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1033,7 +1056,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1076,7 +1099,7 @@
 {
 	"data": {
 		"msg": "链接超时!",
-		"msgCode": 5001
+		"msgCode": 1001
 	},
 	"status": "warning",
 	"key": "timestamp + md5"
@@ -1087,7 +1110,7 @@
 {
 	"data": {
 		"msg": "请求失败!",
-		"msgCode": 5002
+		"msgCode": 1002
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1100,7 +1123,7 @@
 {
 	"data": {
 		"msg": "请选择您的店铺类型!",
-		"msgCode": 5505
+		"msgCode": 1505
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1112,7 +1135,7 @@
 {
 	"data": {
 		"msg": "请填写您的店铺名字!",
-		"msgCode": 5506
+		"msgCode": 1506
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1124,7 +1147,7 @@
 {
 	"data": {
 		"msg": "商品名称不合法，请重新输入!",
-		"msgCode": 5503
+		"msgCode": 1503
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1136,7 +1159,7 @@
 {
 	"data": {
 		"msg": "请填写您的店铺地址!",
-		"msgCode": 5507
+		"msgCode": 1507
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1148,7 +1171,7 @@
 {
 	"data": {
 		"msg": "请上传您的店铺照片!",
-		"msgCode": 5508
+		"msgCode": 1508
 	},
 	"status": "error",
 	"key": "timestamp + md5"
@@ -1160,7 +1183,7 @@
 {
 	"data": {
 		"msg": "图片规格不符合要求，请重新上传!",
-		"msgCode": 5502
+		"msgCode": 1502
 	},
 	"status": "error",
 	"key": "timestamp + md5"
