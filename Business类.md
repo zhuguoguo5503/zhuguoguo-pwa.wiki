@@ -1331,3 +1331,78 @@
 	"key": "timestamp + md5"
 	}
 ```
+
+## 店铺设置（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": "",
+		"name": ""，
+		"logoImg": ""，
+		"intro": ""，
+		"phone": ""，
+		"address": ""，
+		"mainGoods": [
+				""，
+				""，
+				""
+				]
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+4. 检测店铺名字是否唯一*****************************
+```
+{
+	"data": {
+		"msg": "店铺名称不唯一",
+		"msgCode": ****
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
