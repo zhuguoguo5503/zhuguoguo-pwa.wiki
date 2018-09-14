@@ -590,7 +590,11 @@
 		"subCatalog": "",
 		"price": "",
 		"sum": "",
-		"sales": "",
+		"sales": [
+			"",
+			"",
+			""
+			],
 		"description": ""
 			},
 	"url": {
@@ -1394,6 +1398,344 @@
 	"key": "timestamp + md5"
 }
 ```
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+## 店铺装修(选择模板)（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": "",
+		"templateID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+## 自定义装修（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": "",
+		"": "",
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+## 添加/编辑分类（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": "",
+		"catalog": [
+			"",
+			"",
+			""
+			]
+		"subCatalog": [
+			"",
+			"",
+			""
+			]
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+## 下架商品（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": ""，
+		"goodsID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+## 删除商品（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": ""，
+		"goodsID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+## 查看订单详情（未写完，错误代码未写）
+```
+{
+	"data": {
+		"id": ""，
+		"goodsID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
 
 
 
