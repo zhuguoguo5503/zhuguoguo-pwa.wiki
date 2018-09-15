@@ -1694,11 +1694,12 @@
 	}
 ```
 
-## 查看订单详情（未写完，错误代码未写）
+## 回复评论（未写完，错误代码未写）
 ```
 {
 	"data": {
-		"orderID": ""
+		"evaluationID": "",
+		"evaluation": ""
 	},
 	"url": {
 		"self": "route"
@@ -1748,3 +1749,227 @@
 	"key": "timestamp + md5"
 	}
 ```
+
+## 上架商品
+```
+{
+	"data": {
+		"goodsID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+## 下架商品
+```
+{
+	"data": {
+		"goodsID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+## 绑定微信账号
+```
+{
+	"data": {
+		"ID": "",
+		"weixinID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+## 设置管理员账号
+```
+{
+	"data": {
+		"storeID": "",
+		"ID": ""
+	},
+	"url": {
+		"self": "route"
+	},
+	"sharer": {
+		"angel": "",
+		"first": "",
+		"second": ""
+	},
+	"key": "timestmap + md5"
+}
+```
+1. 验证时间戳，误差不超过60s。如果超过60s，返回warning。
+```
+{
+	"data": {
+		"msg": "链接超时!",
+		"msgCode": 1001
+	},
+	"status": "warning",
+	"key": "timestamp + md5"
+}
+```
+2. 验证url.self是否相同。如果不同。
+```
+{
+	"data": {
+		"msg": "请求失败!",
+		"msgCode": 1002
+	},
+	"status": "error",
+	"key": "timestamp + md5"
+}
+```
+3. 检验是否有sharer。如果有则备份，没有则跳过
+
+
+
+
+成功
+```
+{
+	"data": {
+		},
+	"status":"success",
+	"key": "timestamp + md5"
+	}
+```
+
+
+
