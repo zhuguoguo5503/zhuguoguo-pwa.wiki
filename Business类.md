@@ -1698,8 +1698,7 @@
 ```
 {
 	"data": {
-		"id": ""，
-		"goodsID": ""
+		"orderID": ""
 	},
 	"url": {
 		"self": "route"
@@ -1743,6 +1742,7 @@
 ```
 {
 	"data": {
+		
 		},
 	"status":"success",
 	"key": "timestamp + md5"
